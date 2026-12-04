@@ -11,8 +11,15 @@
     </image>
     <generator>Hugo -- 0.170.1</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 30 Nov 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://peabrane.github.io/post/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>The NSA&#39;s post-quantum advisory, and what it might mean for Bitcoin</title>
+      <link>https://peabrane.github.io/post/nsa-advisory-bitcoin/</link>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://peabrane.github.io/post/nsa-advisory-bitcoin/</guid>
+      <description>On December 2 the NSA told national security systems to move to post-quantum cryptography immediately, citing discoveries disclosed by AI companies, and Bitcoin fell as much as 14% the next day. What the public documents say, which parts of Bitcoin they could touch, and which classical results would fit the clues.</description>
+    </item>
     <item>
       <title>Worst-case to average-case for module lattices, without the extended Riemann hypothesis</title>
       <link>https://peabrane.github.io/post/erh-free-module-lattices/</link>

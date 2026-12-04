@@ -11,20 +11,41 @@
     </image>
     <generator>Hugo -- 0.170.1</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 30 Nov 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://peabrane.github.io/tags/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Complexity</title>
-      <link>https://peabrane.github.io/tags/complexity/</link>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-      <guid>https://peabrane.github.io/tags/complexity/</guid>
+      <title>Bitcoin</title>
+      <link>https://peabrane.github.io/tags/bitcoin/</link>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://peabrane.github.io/tags/bitcoin/</guid>
       <description></description>
     </item>
     <item>
       <title>Cryptography</title>
       <link>https://peabrane.github.io/tags/cryptography/</link>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
       <guid>https://peabrane.github.io/tags/cryptography/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Elliptic-Curves</title>
+      <link>https://peabrane.github.io/tags/elliptic-curves/</link>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://peabrane.github.io/tags/elliptic-curves/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Quantum-Computing</title>
+      <link>https://peabrane.github.io/tags/quantum-computing/</link>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://peabrane.github.io/tags/quantum-computing/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Complexity</title>
+      <link>https://peabrane.github.io/tags/complexity/</link>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>https://peabrane.github.io/tags/complexity/</guid>
       <description></description>
     </item>
     <item>
