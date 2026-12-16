@@ -11,8 +11,50 @@
     </image>
     <generator>Hugo -- 0.170.1</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 03 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 09:00:08 -0800</lastBuildDate>
     <atom:link href="https://peabrane.github.io/tags/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Conformal-Field-Theory</title>
+      <link>https://peabrane.github.io/tags/conformal-field-theory/</link>
+      <pubDate>Wed, 16 Dec 2026 09:00:08 -0800</pubDate>
+      <guid>https://peabrane.github.io/tags/conformal-field-theory/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Mathematics</title>
+      <link>https://peabrane.github.io/tags/mathematics/</link>
+      <pubDate>Wed, 16 Dec 2026 09:00:08 -0800</pubDate>
+      <guid>https://peabrane.github.io/tags/mathematics/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Potts-Model</title>
+      <link>https://peabrane.github.io/tags/potts-model/</link>
+      <pubDate>Wed, 16 Dec 2026 09:00:08 -0800</pubDate>
+      <guid>https://peabrane.github.io/tags/potts-model/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Statistical-Mechanics</title>
+      <link>https://peabrane.github.io/tags/statistical-mechanics/</link>
+      <pubDate>Wed, 16 Dec 2026 09:00:08 -0800</pubDate>
+      <guid>https://peabrane.github.io/tags/statistical-mechanics/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Percolation</title>
+      <link>https://peabrane.github.io/tags/percolation/</link>
+      <pubDate>Wed, 16 Dec 2026 09:00:06 -0800</pubDate>
+      <guid>https://peabrane.github.io/tags/percolation/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Probability</title>
+      <link>https://peabrane.github.io/tags/probability/</link>
+      <pubDate>Wed, 16 Dec 2026 09:00:04 -0800</pubDate>
+      <guid>https://peabrane.github.io/tags/probability/</guid>
+      <description></description>
+    </item>
     <item>
       <title>Bitcoin</title>
       <link>https://peabrane.github.io/tags/bitcoin/</link>
@@ -109,20 +151,6 @@
       <link>https://peabrane.github.io/tags/mathematical-physics/</link>
       <pubDate>Sun, 08 Nov 2026 00:00:00 +0000</pubDate>
       <guid>https://peabrane.github.io/tags/mathematical-physics/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Percolation</title>
-      <link>https://peabrane.github.io/tags/percolation/</link>
-      <pubDate>Sun, 08 Nov 2026 00:00:00 +0000</pubDate>
-      <guid>https://peabrane.github.io/tags/percolation/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Probability</title>
-      <link>https://peabrane.github.io/tags/probability/</link>
-      <pubDate>Sun, 08 Nov 2026 00:00:00 +0000</pubDate>
-      <guid>https://peabrane.github.io/tags/probability/</guid>
       <description></description>
     </item>
     <item>

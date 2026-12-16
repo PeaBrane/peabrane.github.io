@@ -2,6 +2,57 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>https://peabrane.github.io/tags/conformal-field-theory/</loc>
+    <lastmod>2026-12-16T09:00:08-08:00</lastmod>
+  </url><url>
+    <loc>https://peabrane.github.io/tags/mathematics/</loc>
+    <lastmod>2026-12-16T09:00:08-08:00</lastmod>
+  </url><url>
+    <loc>https://peabrane.github.io/tags/potts-model/</loc>
+    <lastmod>2026-12-16T09:00:08-08:00</lastmod>
+  </url><url>
+    <loc>https://peabrane.github.io/post/</loc>
+    <lastmod>2026-12-16T09:00:08-08:00</lastmod>
+  </url><url>
+    <loc>https://peabrane.github.io/</loc>
+    <lastmod>2026-12-16T09:00:08-08:00</lastmod>
+  </url><url>
+    <loc>https://peabrane.github.io/tags/statistical-mechanics/</loc>
+    <lastmod>2026-12-16T09:00:08-08:00</lastmod>
+  </url><url>
+    <loc>https://peabrane.github.io/tags/</loc>
+    <lastmod>2026-12-16T09:00:08-08:00</lastmod>
+  </url><url>
+    <loc>https://peabrane.github.io/post/potts-three-state-cft/</loc>
+    <lastmod>2026-12-16T09:00:08-08:00</lastmod>
+  </url><url>
+    <loc>https://peabrane.github.io/post/potts-four-state-cft/</loc>
+    <lastmod>2026-12-16T09:00:07-08:00</lastmod>
+  </url><url>
+    <loc>https://peabrane.github.io/post/fk-radial-spectrum/</loc>
+    <lastmod>2026-12-16T09:00:06-08:00</lastmod>
+  </url><url>
+    <loc>https://peabrane.github.io/tags/percolation/</loc>
+    <lastmod>2026-12-16T09:00:06-08:00</lastmod>
+  </url><url>
+    <loc>https://peabrane.github.io/post/fk-thermal-logarithms/</loc>
+    <lastmod>2026-12-16T09:00:05-08:00</lastmod>
+  </url><url>
+    <loc>https://peabrane.github.io/post/fk-cluster-measures/</loc>
+    <lastmod>2026-12-16T09:00:04-08:00</lastmod>
+  </url><url>
+    <loc>https://peabrane.github.io/tags/probability/</loc>
+    <lastmod>2026-12-16T09:00:04-08:00</lastmod>
+  </url><url>
+    <loc>https://peabrane.github.io/post/potts-four-state-logarithms/</loc>
+    <lastmod>2026-12-16T09:00:03-08:00</lastmod>
+  </url><url>
+    <loc>https://peabrane.github.io/post/percolation-stress/</loc>
+    <lastmod>2026-12-16T09:00:02-08:00</lastmod>
+  </url><url>
+    <loc>https://peabrane.github.io/post/fk-operator-products/</loc>
+    <lastmod>2026-12-16T09:00:01-08:00</lastmod>
+  </url><url>
     <loc>https://peabrane.github.io/tags/bitcoin/</loc>
     <lastmod>2026-12-03T00:00:00+00:00</lastmod>
   </url><url>
@@ -11,16 +62,7 @@
     <loc>https://peabrane.github.io/tags/elliptic-curves/</loc>
     <lastmod>2026-12-03T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://peabrane.github.io/post/</loc>
-    <lastmod>2026-12-03T00:00:00+00:00</lastmod>
-  </url><url>
     <loc>https://peabrane.github.io/tags/quantum-computing/</loc>
-    <lastmod>2026-12-03T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://peabrane.github.io/</loc>
-    <lastmod>2026-12-03T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://peabrane.github.io/tags/</loc>
     <lastmod>2026-12-03T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://peabrane.github.io/post/nsa-advisory-bitcoin/</loc>
@@ -63,12 +105,6 @@
     <lastmod>2026-11-08T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://peabrane.github.io/tags/mathematical-physics/</loc>
-    <lastmod>2026-11-08T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://peabrane.github.io/tags/percolation/</loc>
-    <lastmod>2026-11-08T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://peabrane.github.io/tags/probability/</loc>
     <lastmod>2026-11-08T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://peabrane.github.io/tags/spin-glass/</loc>

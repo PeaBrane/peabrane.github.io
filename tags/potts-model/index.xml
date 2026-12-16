@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Potts-Model on Rudy Pei (裴彦儒)</title>
+    <link>https://peabrane.github.io/tags/potts-model/</link>
+    <description>Recent content in Potts-Model on Rudy Pei (裴彦儒)</description>
+    <image>
+      <title>Rudy Pei (裴彦儒)</title>
+      <url>https://peabrane.github.io/profile_pic.jpg</url>
+      <link>https://peabrane.github.io/profile_pic.jpg</link>
+    </image>
+    <generator>Hugo -- 0.170.1</generator>
+    <language>en</language>
+    <lastBuildDate>Wed, 16 Dec 2026 09:00:08 -0800</lastBuildDate>
+    <atom:link href="https://peabrane.github.io/tags/potts-model/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>The spin-generated conformal field theory of the critical three-state Potts model</title>
+      <link>https://peabrane.github.io/post/potts-three-state-cft/</link>
+      <pubDate>Wed, 16 Dec 2026 09:00:08 -0800</pubDate>
+      <guid>https://peabrane.github.io/post/potts-three-state-cft/</guid>
+      <description>From square-lattice order spins to the D₄ theory at c = 4/5, including all separated spin correlations and the sphere products of the generated fields.</description>
+    </item>
+    <item>
+      <title>The spin-generated conformal field theory of the critical four-state Potts model</title>
+      <link>https://peabrane.github.io/post/potts-four-state-cft/</link>
+      <pubDate>Wed, 16 Dec 2026 09:00:07 -0800</pubDate>
+      <guid>https://peabrane.github.io/post/potts-four-state-cft/</guid>
+      <description>Three order spins generate the c = 1 inversion orbifold. Their mixed three-point constant is the fourth root of two.</description>
+    </item>
+    <item>
+      <title>Quadratic logarithms in the geometric sector of the four-state Potts model</title>
+      <link>https://peabrane.github.io/post/potts-four-state-logarithms/</link>
+      <pubDate>Wed, 16 Dec 2026 09:00:03 -0800</pubDate>
+      <guid>https://peabrane.github.io/post/potts-four-state-logarithms/</guid>
+      <description>An exact six-point cluster partition detects a squared logarithm at dimension five and angular frequency three.</description>
+    </item>
+  </channel>
+</rss>
