@@ -2,37 +2,43 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>https://peabrane.github.io/tags/ising/</loc>
+    <lastmod>2026-12-16T12:25:00-08:00</lastmod>
+  </url><url>
+    <loc>https://peabrane.github.io/tags/mathematics/</loc>
+    <lastmod>2026-12-16T12:25:00-08:00</lastmod>
+  </url><url>
+    <loc>https://peabrane.github.io/tags/percolation/</loc>
+    <lastmod>2026-12-16T12:25:00-08:00</lastmod>
+  </url><url>
+    <loc>https://peabrane.github.io/post/</loc>
+    <lastmod>2026-12-16T12:25:00-08:00</lastmod>
+  </url><url>
+    <loc>https://peabrane.github.io/</loc>
+    <lastmod>2026-12-16T12:25:00-08:00</lastmod>
+  </url><url>
+    <loc>https://peabrane.github.io/tags/statistical-mechanics/</loc>
+    <lastmod>2026-12-16T12:25:00-08:00</lastmod>
+  </url><url>
+    <loc>https://peabrane.github.io/tags/</loc>
+    <lastmod>2026-12-16T12:25:00-08:00</lastmod>
+  </url><url>
+    <loc>https://peabrane.github.io/post/fk-ising-pairing/</loc>
+    <lastmod>2026-12-16T12:25:00-08:00</lastmod>
+  </url><url>
     <loc>https://peabrane.github.io/tags/conformal-field-theory/</loc>
     <lastmod>2026-12-16T09:00:08-08:00</lastmod>
   </url><url>
     <loc>https://peabrane.github.io/post/potts-three-state-cft/</loc>
     <lastmod>2026-12-16T09:00:08-08:00</lastmod>
   </url><url>
-    <loc>https://peabrane.github.io/tags/mathematics/</loc>
-    <lastmod>2026-12-16T09:00:08-08:00</lastmod>
-  </url><url>
     <loc>https://peabrane.github.io/tags/potts-model/</loc>
-    <lastmod>2026-12-16T09:00:08-08:00</lastmod>
-  </url><url>
-    <loc>https://peabrane.github.io/post/</loc>
-    <lastmod>2026-12-16T09:00:08-08:00</lastmod>
-  </url><url>
-    <loc>https://peabrane.github.io/</loc>
-    <lastmod>2026-12-16T09:00:08-08:00</lastmod>
-  </url><url>
-    <loc>https://peabrane.github.io/tags/statistical-mechanics/</loc>
-    <lastmod>2026-12-16T09:00:08-08:00</lastmod>
-  </url><url>
-    <loc>https://peabrane.github.io/tags/</loc>
     <lastmod>2026-12-16T09:00:08-08:00</lastmod>
   </url><url>
     <loc>https://peabrane.github.io/post/potts-four-state-cft/</loc>
     <lastmod>2026-12-16T09:00:07-08:00</lastmod>
   </url><url>
     <loc>https://peabrane.github.io/post/fk-radial-spectrum/</loc>
-    <lastmod>2026-12-16T09:00:06-08:00</lastmod>
-  </url><url>
-    <loc>https://peabrane.github.io/tags/percolation/</loc>
     <lastmod>2026-12-16T09:00:06-08:00</lastmod>
   </url><url>
     <loc>https://peabrane.github.io/post/fk-thermal-logarithms/</loc>
@@ -203,6 +209,9 @@
     <loc>https://peabrane.github.io/comps/lofi/</loc>
     <lastmod>2020-07-13T00:00:00+00:00</lastmod>
   </url><url>
+    <loc>https://peabrane.github.io/tags/lofi/</loc>
+    <lastmod>2020-07-13T00:00:00+00:00</lastmod>
+  </url><url>
     <loc>https://peabrane.github.io/poems/</loc>
     <lastmod>2020-07-01T00:00:00+00:00</lastmod>
   </url><url>
@@ -260,7 +269,11 @@
     <loc>https://peabrane.github.io/comps/opus_1/</loc>
     <lastmod>2017-04-29T00:00:00+00:00</lastmod>
   </url><url>
+    <loc>https://peabrane.github.io/archives/</loc>
+  </url><url>
     <loc>https://peabrane.github.io/cv/</loc>
+  </url><url>
+    <loc>https://peabrane.github.io/publications/</loc>
   </url><url>
     <loc>https://peabrane.github.io/search/</loc>
   </url><url>

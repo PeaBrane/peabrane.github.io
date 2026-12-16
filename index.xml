@@ -11,8 +11,15 @@
     </image>
     <generator>Hugo -- 0.170.1</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 09:00:08 -0800</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 12:25:00 -0800</lastBuildDate>
     <atom:link href="https://peabrane.github.io/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>What two FK-Ising connections tell you about a third</title>
+      <link>https://peabrane.github.io/post/fk-ising-pairing/</link>
+      <pubDate>Wed, 16 Dec 2026 12:25:00 -0800</pubDate>
+      <guid>https://peabrane.github.io/post/fk-ising-pairing/</guid>
+      <description>A matrix inequality links different shapes of a four-point connection in critical FK-Ising. Try the three-site test, then see where the positivity comes from.</description>
+    </item>
     <item>
       <title>How two spins determine the three-state Potts conformal field theory</title>
       <link>https://peabrane.github.io/post/potts-three-state-cft/</link>
@@ -307,7 +314,7 @@ Convening streams the withered fish shall &lt;span style=&#34;color: #66BB6A&#34
 &lt;li&gt;Research @ MIT in Wolfgang Ketterle&amp;rsquo;s (Nobel laureate) &lt;a href=&#34;https://dypole.mit.edu/&#34;&gt;Dypole lab&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;Physics + Math&lt;/strong&gt; @ UCLA (summa cum laude, done in 2 years)&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;Open the PDF directly: &lt;a href=&#34;https://peabrane.github.io/cv/pei_cv.pdf&#34;&gt;view CV&lt;/a&gt; | &lt;a href=&#34;https://peabrane.github.io/cv/pei_cv.pdf&#34;&gt;download CV&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://peabrane.github.io/cv/pei_cv.pdf&#34;&gt;View CV&lt;/a&gt; · &lt;a href=&#34;https://peabrane.github.io/cv/pei_cv.pdf&#34; download&gt;Download CV&lt;/a&gt;&lt;/p&gt;
 &lt;embed src=&#34;https://peabrane.github.io/cv/pei_cv.pdf&#34; type=&#34;application/pdf&#34; width=&#34;100%&#34; height=&#34;800px&#34; /&gt;</description>
     </item>
   </channel>
