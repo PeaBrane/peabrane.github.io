@@ -14,18 +14,18 @@
     <lastBuildDate>Wed, 16 Dec 2026 09:00:08 -0800</lastBuildDate>
     <atom:link href="https://peabrane.github.io/tags/statistical-mechanics/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>The spin-generated conformal field theory of the critical three-state Potts model</title>
+      <title>How two spins determine the three-state Potts conformal field theory</title>
       <link>https://peabrane.github.io/post/potts-three-state-cft/</link>
       <pubDate>Wed, 16 Dec 2026 09:00:08 -0800</pubDate>
       <guid>https://peabrane.github.io/post/potts-three-state-cft/</guid>
-      <description>From square-lattice order spins to the D₄ theory at c = 4/5, including all separated spin correlations and the sphere products of the generated fields.</description>
+      <description>A proof walkthrough for the critical three-state Potts model. Two measurements of a spin pair force the central charge to be 4/5 and help determine the D₄ spectrum.</description>
     </item>
     <item>
-      <title>The spin-generated conformal field theory of the critical four-state Potts model</title>
+      <title>Why the fourth root of two appears in the four-state Potts model</title>
       <link>https://peabrane.github.io/post/potts-four-state-cft/</link>
       <pubDate>Wed, 16 Dec 2026 09:00:07 -0800</pubDate>
       <guid>https://peabrane.github.io/post/potts-four-state-cft/</guid>
-      <description>Three order spins generate the c = 1 inversion orbifold. Their mixed three-point constant is the fourth root of two.</description>
+      <description>A proof walkthrough from colouring clusters to a mixed three-point constant and the c = 1 orbifold. The key is to bring four spins together in two different ways.</description>
     </item>
     <item>
       <title>A discrete radial spectrum for planar random-cluster connectivities</title>

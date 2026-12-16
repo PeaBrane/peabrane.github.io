@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 492" width="720" height="492" role="img" aria-labelledby="title desc">
+  <title id="title">Which cluster partitions survive the change of signs?</title>
+  <desc id="desc">The all-connected event and 12 paired with 34 contribute one to both XXXX and XXYY. The partitions 13 with 24 and 14 with 23 contribute only to XXXX. All other partitions contribute zero.</desc>
+  <rect width="720" height="492" fill="#f2f5f8"/>
+  <g font-family="Arial, sans-serif" fill="#162a42" text-anchor="middle">
+    <g font-weight="bold" font-size="24">
+      <text x="150" y="44">Clusters</text>
+      <text x="351" y="44">XXXX</text>
+      <text x="480" y="44">XXYY</text>
+      <text x="625" y="44">Difference</text>
+    </g>
+    <g transform="translate(0 116)">
+      <rect x="16" y="-51" width="688" height="97" rx="9" fill="#ffffff"/>
+      <g stroke-linecap="round" stroke-width="5" fill="none">
+        <path d="M51 0H249" stroke="#195880"/>
+      </g>
+      <circle cx="51" r="17" fill="#195880"/><text x="51" y="8" font-size="22" fill="#fff">1</text>
+      <circle cx="110" r="17" fill="#195880"/><text x="110" y="8" font-size="22" fill="#fff">2</text>
+      <circle cx="190" r="17" fill="#195880"/><text x="190" y="8" font-size="22" fill="#fff">3</text>
+      <circle cx="249" r="17" fill="#195880"/><text x="249" y="8" font-size="22" fill="#fff">4</text>
+      <g font-size="28">
+        <text x="351" y="9">1</text>
+        <text x="480" y="9">1</text>
+        <text x="625" y="9" font-weight="bold" fill="#627486">0</text>
+      </g>
+    </g>
+    <g transform="translate(0 220)">
+      <rect x="16" y="-51" width="688" height="97" rx="9" fill="#ffffff"/>
+      <g stroke-linecap="round" stroke-width="5" fill="none">
+        <path d="M51 0H110" stroke="#195880"/><path d="M190 0H249" stroke="#a74921"/>
+      </g>
+      <circle cx="51" r="17" fill="#195880"/><text x="51" y="8" font-size="22" fill="#fff">1</text>
+      <circle cx="110" r="17" fill="#195880"/><text x="110" y="8" font-size="22" fill="#fff">2</text>
+      <circle cx="190" r="17" fill="#a74921"/><text x="190" y="8" font-size="22" fill="#fff">3</text>
+      <circle cx="249" r="17" fill="#a74921"/><text x="249" y="8" font-size="22" fill="#fff">4</text>
+      <g font-size="28">
+        <text x="351" y="9">1</text>
+        <text x="480" y="9">1</text>
+        <text x="625" y="9" font-weight="bold" fill="#627486">0</text>
+      </g>
+    </g>
+    <g transform="translate(0 324)">
+      <rect x="16" y="-51" width="688" height="97" rx="9" fill="#def2ec"/>
+      <g stroke-linecap="round" stroke-width="5" fill="none">
+        <path d="M51 0C51 -44 190 -44 190 0" stroke="#195880"/><path d="M110 0C110 42 249 42 249 0" stroke="#a74921"/>
+      </g>
+      <circle cx="51" r="17" fill="#195880"/><text x="51" y="8" font-size="22" fill="#fff">1</text>
+      <circle cx="110" r="17" fill="#a74921"/><text x="110" y="8" font-size="22" fill="#fff">2</text>
+      <circle cx="190" r="17" fill="#195880"/><text x="190" y="8" font-size="22" fill="#fff">3</text>
+      <circle cx="249" r="17" fill="#a74921"/><text x="249" y="8" font-size="22" fill="#fff">4</text>
+      <g font-size="28">
+        <text x="351" y="9">1</text>
+        <text x="480" y="9">0</text>
+        <text x="625" y="9" font-weight="bold" fill="#075e57">1</text>
+      </g>
+    </g>
+    <g transform="translate(0 428)">
+      <rect x="16" y="-51" width="688" height="97" rx="9" fill="#def2ec"/>
+      <g stroke-linecap="round" stroke-width="5" fill="none">
+        <path d="M51 0C51 -49 249 -49 249 0" stroke="#195880"/><path d="M110 0C110 33 190 33 190 0" stroke="#a74921"/>
+      </g>
+      <circle cx="51" r="17" fill="#195880"/><text x="51" y="8" font-size="22" fill="#fff">1</text>
+      <circle cx="110" r="17" fill="#a74921"/><text x="110" y="8" font-size="22" fill="#fff">2</text>
+      <circle cx="190" r="17" fill="#a74921"/><text x="190" y="8" font-size="22" fill="#fff">3</text>
+      <circle cx="249" r="17" fill="#195880"/><text x="249" y="8" font-size="22" fill="#fff">4</text>
+      <g font-size="28">
+        <text x="351" y="9">1</text>
+        <text x="480" y="9">0</text>
+        <text x="625" y="9" font-weight="bold" fill="#075e57">1</text>
+      </g>
+    </g>
+  </g>
+</svg>

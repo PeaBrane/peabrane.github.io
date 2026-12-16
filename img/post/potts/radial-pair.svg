@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 356" width="720" height="356" role="img" aria-labelledby="title desc">
+  <title id="title">Shrink one spin pair and keep its reflected copy fixed</title>
+  <desc id="desc">On the left the interior marks have distance one half from the centre. Their images across the circle have distance two. On the right the interior marks are three times closer to the centre. The two outer marks stay fixed.</desc>
+  <rect width="720" height="356" fill="#f2f5f8"/>
+  <g font-family="Arial, sans-serif" fill="#162a42" text-anchor="middle">
+    <text x="180" y="45" font-size="26" font-weight="bold">Reflect the pair</text>
+    <text x="540" y="45" font-size="26" font-weight="bold">Shrink the inside</text>
+    <path d="M360 24V270" stroke="#c4d0dc" stroke-width="1.5"/>
+    <g transform="translate(180 162)">
+      <circle r="72" fill="#fff" stroke="#7b8ea3" stroke-width="2.5"/>
+      <path d="M-155 0H155" stroke="#aab9c6" stroke-width="2" stroke-dasharray="5 5"/>
+      <path d="M0 -7V7" stroke="#475569" stroke-width="2"/>
+      <circle cx="-144" r="9" fill="#a74921"/>
+      <circle cx="144" r="9" fill="#a74921"/>
+      <path d="M-36 -22V-32H36V-22" fill="none" stroke="#077366" stroke-width="2"/>
+      <text y="-40" font-size="22" fill="#077366">1</text>
+      <circle cx="-36" r="8" fill="#077366"/>
+      <circle cx="36" r="8" fill="#077366"/>
+    </g>
+    <text x="180" y="270" font-size="23" fill="#263e58">Separation 1</text>
+    <g transform="translate(540 162)">
+      <circle r="72" fill="#fff" stroke="#7b8ea3" stroke-width="2.5"/>
+      <path d="M-155 0H155" stroke="#aab9c6" stroke-width="2" stroke-dasharray="5 5"/>
+      <path d="M0 -7V7" stroke="#475569" stroke-width="2"/>
+      <circle cx="-144" r="9" fill="#a74921"/>
+      <circle cx="144" r="9" fill="#a74921"/>
+      <g stroke="#077366" fill="none" stroke-width="2.5">
+        <path d="M-42 -30H-11L-19 -38M-11 -30L-19 -22"/>
+        <path d="M42 -30H11L19 -38M11 -30L19 -22"/>
+      </g>
+      <circle cx="-12" r="8" fill="#077366"/>
+      <circle cx="12" r="8" fill="#077366"/>
+    </g>
+    <text x="540" y="270" font-size="23" fill="#263e58">Separation 1/3</text>
+    <path d="M24 289H696" stroke="#c4d0dc" stroke-width="1.5"/>
+    <circle cx="117" cy="320" r="8" fill="#077366"/>
+    <text x="207" y="328" fill="#075e57" font-size="23">Inner pair</text>
+    <circle cx="375" cy="320" r="9" fill="#a74921"/>
+    <text x="512" y="328" fill="#893d1d" font-size="23">Reflected pair</text>
+  </g>
+</svg>
