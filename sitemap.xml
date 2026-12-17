@@ -2,25 +2,34 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>https://peabrane.github.io/post/statmech-lean/</loc>
+    <lastmod>2026-12-16T18:29:00-08:00</lastmod>
+  </url><url>
+    <loc>https://peabrane.github.io/tags/lean/</loc>
+    <lastmod>2026-12-16T18:29:00-08:00</lastmod>
+  </url><url>
+    <loc>https://peabrane.github.io/tags/mathematics/</loc>
+    <lastmod>2026-12-16T18:29:00-08:00</lastmod>
+  </url><url>
+    <loc>https://peabrane.github.io/tags/potts-model/</loc>
+    <lastmod>2026-12-16T18:29:00-08:00</lastmod>
+  </url><url>
+    <loc>https://peabrane.github.io/post/</loc>
+    <lastmod>2026-12-16T18:29:00-08:00</lastmod>
+  </url><url>
+    <loc>https://peabrane.github.io/</loc>
+    <lastmod>2026-12-16T18:29:00-08:00</lastmod>
+  </url><url>
+    <loc>https://peabrane.github.io/tags/statistical-mechanics/</loc>
+    <lastmod>2026-12-16T18:29:00-08:00</lastmod>
+  </url><url>
+    <loc>https://peabrane.github.io/tags/</loc>
+    <lastmod>2026-12-16T18:29:00-08:00</lastmod>
+  </url><url>
     <loc>https://peabrane.github.io/tags/ising/</loc>
     <lastmod>2026-12-16T12:25:00-08:00</lastmod>
   </url><url>
-    <loc>https://peabrane.github.io/tags/mathematics/</loc>
-    <lastmod>2026-12-16T12:25:00-08:00</lastmod>
-  </url><url>
     <loc>https://peabrane.github.io/tags/percolation/</loc>
-    <lastmod>2026-12-16T12:25:00-08:00</lastmod>
-  </url><url>
-    <loc>https://peabrane.github.io/post/</loc>
-    <lastmod>2026-12-16T12:25:00-08:00</lastmod>
-  </url><url>
-    <loc>https://peabrane.github.io/</loc>
-    <lastmod>2026-12-16T12:25:00-08:00</lastmod>
-  </url><url>
-    <loc>https://peabrane.github.io/tags/statistical-mechanics/</loc>
-    <lastmod>2026-12-16T12:25:00-08:00</lastmod>
-  </url><url>
-    <loc>https://peabrane.github.io/tags/</loc>
     <lastmod>2026-12-16T12:25:00-08:00</lastmod>
   </url><url>
     <loc>https://peabrane.github.io/post/fk-ising-pairing/</loc>
@@ -30,9 +39,6 @@
     <lastmod>2026-12-16T09:00:08-08:00</lastmod>
   </url><url>
     <loc>https://peabrane.github.io/post/potts-three-state-cft/</loc>
-    <lastmod>2026-12-16T09:00:08-08:00</lastmod>
-  </url><url>
-    <loc>https://peabrane.github.io/tags/potts-model/</loc>
     <lastmod>2026-12-16T09:00:08-08:00</lastmod>
   </url><url>
     <loc>https://peabrane.github.io/post/potts-four-state-cft/</loc>
@@ -93,9 +99,6 @@
     <lastmod>2026-11-20T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://peabrane.github.io/tags/formal-proofs/</loc>
-    <lastmod>2026-11-20T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://peabrane.github.io/tags/lean/</loc>
     <lastmod>2026-11-20T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://peabrane.github.io/tags/riemann-hypothesis/</loc>

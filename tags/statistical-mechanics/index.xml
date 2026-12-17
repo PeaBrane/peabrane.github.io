@@ -11,8 +11,15 @@
     </image>
     <generator>Hugo -- 0.170.1</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 12:25:00 -0800</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 18:29:00 -0800</lastBuildDate>
     <atom:link href="https://peabrane.github.io/tags/statistical-mechanics/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Four spins, two pairings, one answer</title>
+      <link>https://peabrane.github.io/post/statmech-lean/</link>
+      <pubDate>Wed, 16 Dec 2026 18:29:00 -0800</pubDate>
+      <guid>https://peabrane.github.io/post/statmech-lean/</guid>
+      <description>Toggle four bonds to see what a Potts spin measures. Then follow a Lean proof from cluster colors to an analytic lemma for the three-state CFT.</description>
+    </item>
     <item>
       <title>What two FK-Ising connections tell you about a third</title>
       <link>https://peabrane.github.io/post/fk-ising-pairing/</link>
