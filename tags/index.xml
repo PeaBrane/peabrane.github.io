@@ -11,22 +11,8 @@
     </image>
     <generator>Hugo -- 0.170.1</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 19:05:00 -0800</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 18:29:00 -0800</lastBuildDate>
     <atom:link href="https://peabrane.github.io/tags/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>Mathematical-Physics</title>
-      <link>https://peabrane.github.io/tags/mathematical-physics/</link>
-      <pubDate>Wed, 16 Dec 2026 19:05:00 -0800</pubDate>
-      <guid>https://peabrane.github.io/tags/mathematical-physics/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Quantum-Computing</title>
-      <link>https://peabrane.github.io/tags/quantum-computing/</link>
-      <pubDate>Wed, 16 Dec 2026 19:05:00 -0800</pubDate>
-      <guid>https://peabrane.github.io/tags/quantum-computing/</guid>
-      <description></description>
-    </item>
     <item>
       <title>Lean</title>
       <link>https://peabrane.github.io/tags/lean/</link>
@@ -105,6 +91,13 @@
       <description></description>
     </item>
     <item>
+      <title>Quantum-Computing</title>
+      <link>https://peabrane.github.io/tags/quantum-computing/</link>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://peabrane.github.io/tags/quantum-computing/</guid>
+      <description></description>
+    </item>
+    <item>
       <title>Complexity</title>
       <link>https://peabrane.github.io/tags/complexity/</link>
       <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
@@ -158,6 +151,13 @@
       <link>https://peabrane.github.io/tags/markov-chains/</link>
       <pubDate>Sun, 08 Nov 2026 00:00:00 +0000</pubDate>
       <guid>https://peabrane.github.io/tags/markov-chains/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Mathematical-Physics</title>
+      <link>https://peabrane.github.io/tags/mathematical-physics/</link>
+      <pubDate>Sun, 08 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>https://peabrane.github.io/tags/mathematical-physics/</guid>
       <description></description>
     </item>
     <item>
