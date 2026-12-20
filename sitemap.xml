@@ -1,285 +1,915 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-  xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://peabrane.github.io/publications/</loc>
+    <lastmod>2026-12-19T00:00:00&#43;00:00</lastmod>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/</loc>
+    <lastmod>2026-12-19T00:00:00&#43;00:00</lastmod>
+  </url>
   <url>
     <loc>https://peabrane.github.io/post/statmech-lean/</loc>
     <lastmod>2026-12-16T18:29:00-08:00</lastmod>
-  </url><url>
+  </url>
+  <url>
     <loc>https://peabrane.github.io/tags/lean/</loc>
     <lastmod>2026-12-16T18:29:00-08:00</lastmod>
-  </url><url>
+  </url>
+  <url>
     <loc>https://peabrane.github.io/tags/mathematics/</loc>
     <lastmod>2026-12-16T18:29:00-08:00</lastmod>
-  </url><url>
+  </url>
+  <url>
     <loc>https://peabrane.github.io/tags/potts-model/</loc>
     <lastmod>2026-12-16T18:29:00-08:00</lastmod>
-  </url><url>
+  </url>
+  <url>
     <loc>https://peabrane.github.io/post/</loc>
     <lastmod>2026-12-16T18:29:00-08:00</lastmod>
-  </url><url>
-    <loc>https://peabrane.github.io/</loc>
-    <lastmod>2026-12-16T18:29:00-08:00</lastmod>
-  </url><url>
+  </url>
+  <url>
     <loc>https://peabrane.github.io/tags/statistical-mechanics/</loc>
     <lastmod>2026-12-16T18:29:00-08:00</lastmod>
-  </url><url>
+  </url>
+  <url>
     <loc>https://peabrane.github.io/tags/</loc>
     <lastmod>2026-12-16T18:29:00-08:00</lastmod>
-  </url><url>
+  </url>
+  <url>
     <loc>https://peabrane.github.io/tags/ising/</loc>
     <lastmod>2026-12-16T12:25:00-08:00</lastmod>
-  </url><url>
+  </url>
+  <url>
     <loc>https://peabrane.github.io/tags/percolation/</loc>
     <lastmod>2026-12-16T12:25:00-08:00</lastmod>
-  </url><url>
+  </url>
+  <url>
     <loc>https://peabrane.github.io/post/fk-ising-pairing/</loc>
     <lastmod>2026-12-16T12:25:00-08:00</lastmod>
-  </url><url>
+  </url>
+  <url>
     <loc>https://peabrane.github.io/tags/conformal-field-theory/</loc>
     <lastmod>2026-12-16T09:00:08-08:00</lastmod>
-  </url><url>
+  </url>
+  <url>
     <loc>https://peabrane.github.io/post/potts-three-state-cft/</loc>
     <lastmod>2026-12-16T09:00:08-08:00</lastmod>
-  </url><url>
+  </url>
+  <url>
     <loc>https://peabrane.github.io/post/potts-four-state-cft/</loc>
     <lastmod>2026-12-16T09:00:07-08:00</lastmod>
-  </url><url>
+  </url>
+  <url>
     <loc>https://peabrane.github.io/post/fk-radial-spectrum/</loc>
     <lastmod>2026-12-16T09:00:06-08:00</lastmod>
-  </url><url>
+  </url>
+  <url>
     <loc>https://peabrane.github.io/post/fk-thermal-logarithms/</loc>
     <lastmod>2026-12-16T09:00:05-08:00</lastmod>
-  </url><url>
+  </url>
+  <url>
     <loc>https://peabrane.github.io/post/fk-cluster-measures/</loc>
     <lastmod>2026-12-16T09:00:04-08:00</lastmod>
-  </url><url>
+  </url>
+  <url>
     <loc>https://peabrane.github.io/tags/probability/</loc>
     <lastmod>2026-12-16T09:00:04-08:00</lastmod>
-  </url><url>
+  </url>
+  <url>
     <loc>https://peabrane.github.io/post/potts-four-state-logarithms/</loc>
     <lastmod>2026-12-16T09:00:03-08:00</lastmod>
-  </url><url>
+  </url>
+  <url>
     <loc>https://peabrane.github.io/post/percolation-stress/</loc>
     <lastmod>2026-12-16T09:00:02-08:00</lastmod>
-  </url><url>
+  </url>
+  <url>
     <loc>https://peabrane.github.io/post/fk-operator-products/</loc>
     <lastmod>2026-12-16T09:00:01-08:00</lastmod>
-  </url><url>
+  </url>
+  <url>
     <loc>https://peabrane.github.io/tags/bitcoin/</loc>
-    <lastmod>2026-12-03T00:00:00+00:00</lastmod>
-  </url><url>
+    <lastmod>2026-12-03T00:00:00&#43;00:00</lastmod>
+  </url>
+  <url>
     <loc>https://peabrane.github.io/tags/cryptography/</loc>
-    <lastmod>2026-12-03T00:00:00+00:00</lastmod>
-  </url><url>
+    <lastmod>2026-12-03T00:00:00&#43;00:00</lastmod>
+  </url>
+  <url>
     <loc>https://peabrane.github.io/tags/elliptic-curves/</loc>
-    <lastmod>2026-12-03T00:00:00+00:00</lastmod>
-  </url><url>
+    <lastmod>2026-12-03T00:00:00&#43;00:00</lastmod>
+  </url>
+  <url>
     <loc>https://peabrane.github.io/tags/quantum-computing/</loc>
-    <lastmod>2026-12-03T00:00:00+00:00</lastmod>
-  </url><url>
+    <lastmod>2026-12-03T00:00:00&#43;00:00</lastmod>
+  </url>
+  <url>
     <loc>https://peabrane.github.io/post/nsa-advisory-bitcoin/</loc>
-    <lastmod>2026-12-03T00:00:00+00:00</lastmod>
-  </url><url>
+    <lastmod>2026-12-03T00:00:00&#43;00:00</lastmod>
+  </url>
+  <url>
     <loc>https://peabrane.github.io/tags/complexity/</loc>
-    <lastmod>2026-11-30T00:00:00+00:00</lastmod>
-  </url><url>
+    <lastmod>2026-11-30T00:00:00&#43;00:00</lastmod>
+  </url>
+  <url>
     <loc>https://peabrane.github.io/tags/lattices/</loc>
-    <lastmod>2026-11-30T00:00:00+00:00</lastmod>
-  </url><url>
+    <lastmod>2026-11-30T00:00:00&#43;00:00</lastmod>
+  </url>
+  <url>
     <loc>https://peabrane.github.io/tags/number-theory/</loc>
-    <lastmod>2026-11-30T00:00:00+00:00</lastmod>
-  </url><url>
+    <lastmod>2026-11-30T00:00:00&#43;00:00</lastmod>
+  </url>
+  <url>
     <loc>https://peabrane.github.io/post/erh-free-module-lattices/</loc>
-    <lastmod>2026-11-30T00:00:00+00:00</lastmod>
-  </url><url>
+    <lastmod>2026-11-30T00:00:00&#43;00:00</lastmod>
+  </url>
+  <url>
     <loc>https://peabrane.github.io/post/riemann-hypothesis-lean-roadmap/</loc>
-    <lastmod>2026-11-20T00:00:00+00:00</lastmod>
-  </url><url>
+    <lastmod>2026-11-20T00:00:00&#43;00:00</lastmod>
+  </url>
+  <url>
     <loc>https://peabrane.github.io/tags/ai-for-math/</loc>
-    <lastmod>2026-11-20T00:00:00+00:00</lastmod>
-  </url><url>
+    <lastmod>2026-11-20T00:00:00&#43;00:00</lastmod>
+  </url>
+  <url>
     <loc>https://peabrane.github.io/tags/formal-proofs/</loc>
-    <lastmod>2026-11-20T00:00:00+00:00</lastmod>
-  </url><url>
+    <lastmod>2026-11-20T00:00:00&#43;00:00</lastmod>
+  </url>
+  <url>
     <loc>https://peabrane.github.io/tags/riemann-hypothesis/</loc>
-    <lastmod>2026-11-20T00:00:00+00:00</lastmod>
-  </url><url>
+    <lastmod>2026-11-20T00:00:00&#43;00:00</lastmod>
+  </url>
+  <url>
     <loc>https://peabrane.github.io/post/dancing-with-frustration/</loc>
-    <lastmod>2026-11-08T00:00:00+00:00</lastmod>
-  </url><url>
+    <lastmod>2026-11-08T00:00:00&#43;00:00</lastmod>
+  </url>
+  <url>
     <loc>https://peabrane.github.io/tags/disordered-systems/</loc>
-    <lastmod>2026-11-08T00:00:00+00:00</lastmod>
-  </url><url>
+    <lastmod>2026-11-08T00:00:00&#43;00:00</lastmod>
+  </url>
+  <url>
     <loc>https://peabrane.github.io/tags/markov-chains/</loc>
-    <lastmod>2026-11-08T00:00:00+00:00</lastmod>
-  </url><url>
+    <lastmod>2026-11-08T00:00:00&#43;00:00</lastmod>
+  </url>
+  <url>
     <loc>https://peabrane.github.io/tags/mathematical-physics/</loc>
-    <lastmod>2026-11-08T00:00:00+00:00</lastmod>
-  </url><url>
+    <lastmod>2026-11-08T00:00:00&#43;00:00</lastmod>
+  </url>
+  <url>
     <loc>https://peabrane.github.io/tags/spin-glass/</loc>
-    <lastmod>2026-11-08T00:00:00+00:00</lastmod>
-  </url><url>
+    <lastmod>2026-11-08T00:00:00&#43;00:00</lastmod>
+  </url>
+  <url>
     <loc>https://peabrane.github.io/post/gluing-green-functions/</loc>
-    <lastmod>2026-11-08T00:00:00+00:00</lastmod>
-  </url><url>
+    <lastmod>2026-11-08T00:00:00&#43;00:00</lastmod>
+  </url>
+  <url>
     <loc>https://peabrane.github.io/tags/fourier-analysis/</loc>
-    <lastmod>2026-10-10T00:00:00+00:00</lastmod>
-  </url><url>
+    <lastmod>2026-10-10T00:00:00&#43;00:00</lastmod>
+  </url>
+  <url>
     <loc>https://peabrane.github.io/post/spin-glass-chaos-boolean-fourier/</loc>
-    <lastmod>2026-10-10T00:00:00+00:00</lastmod>
-  </url><url>
+    <lastmod>2026-10-10T00:00:00&#43;00:00</lastmod>
+  </url>
+  <url>
     <loc>https://peabrane.github.io/post/unwritten-corollaries/</loc>
-    <lastmod>2026-10-08T00:00:00+00:00</lastmod>
-  </url><url>
+    <lastmod>2026-10-08T00:00:00&#43;00:00</lastmod>
+  </url>
+  <url>
     <loc>https://peabrane.github.io/post/percolation-seeds-to-infinity/</loc>
-    <lastmod>2026-10-08T00:00:00+00:00</lastmod>
-  </url><url>
+    <lastmod>2026-10-08T00:00:00&#43;00:00</lastmod>
+  </url>
+  <url>
     <loc>https://peabrane.github.io/tags/math-visualization/</loc>
-    <lastmod>2026-10-08T00:00:00+00:00</lastmod>
-  </url><url>
+    <lastmod>2026-10-08T00:00:00&#43;00:00</lastmod>
+  </url>
+  <url>
     <loc>https://peabrane.github.io/tags/quantum-spin-chains/</loc>
-    <lastmod>2026-10-08T00:00:00+00:00</lastmod>
-  </url><url>
+    <lastmod>2026-10-08T00:00:00&#43;00:00</lastmod>
+  </url>
+  <url>
     <loc>https://peabrane.github.io/post/theta-pc-visualized/</loc>
-    <lastmod>2026-10-07T00:00:00+00:00</lastmod>
-  </url><url>
+    <lastmod>2026-10-07T00:00:00&#43;00:00</lastmod>
+  </url>
+  <url>
     <loc>https://peabrane.github.io/tags/distributed-systems/</loc>
-    <lastmod>2026-08-25T00:00:00+00:00</lastmod>
-  </url><url>
+    <lastmod>2026-08-25T00:00:00&#43;00:00</lastmod>
+  </url>
+  <url>
     <loc>https://peabrane.github.io/post/anyscale-routing/</loc>
-    <lastmod>2026-08-25T00:00:00+00:00</lastmod>
-  </url><url>
+    <lastmod>2026-08-25T00:00:00&#43;00:00</lastmod>
+  </url>
+  <url>
     <loc>https://peabrane.github.io/tags/llm-inference/</loc>
-    <lastmod>2026-08-25T00:00:00+00:00</lastmod>
-  </url><url>
+    <lastmod>2026-08-25T00:00:00&#43;00:00</lastmod>
+  </url>
+  <url>
     <loc>https://peabrane.github.io/tags/ray/</loc>
-    <lastmod>2026-08-25T00:00:00+00:00</lastmod>
-  </url><url>
+    <lastmod>2026-08-25T00:00:00&#43;00:00</lastmod>
+  </url>
+  <url>
     <loc>https://peabrane.github.io/tags/routing/</loc>
-    <lastmod>2026-08-25T00:00:00+00:00</lastmod>
-  </url><url>
+    <lastmod>2026-08-25T00:00:00&#43;00:00</lastmod>
+  </url>
+  <url>
     <loc>https://peabrane.github.io/post/gcore-global-routing/</loc>
-    <lastmod>2026-07-20T00:00:00+00:00</lastmod>
-  </url><url>
+    <lastmod>2026-07-20T00:00:00&#43;00:00</lastmod>
+  </url>
+  <url>
     <loc>https://peabrane.github.io/tags/rust/</loc>
-    <lastmod>2026-07-20T00:00:00+00:00</lastmod>
-  </url><url>
+    <lastmod>2026-07-20T00:00:00&#43;00:00</lastmod>
+  </url>
+  <url>
     <loc>https://peabrane.github.io/post/dynosim/</loc>
-    <lastmod>2026-05-29T00:00:00+00:00</lastmod>
-  </url><url>
+    <lastmod>2026-05-29T00:00:00&#43;00:00</lastmod>
+  </url>
+  <url>
     <loc>https://peabrane.github.io/tags/optimization/</loc>
-    <lastmod>2026-05-29T00:00:00+00:00</lastmod>
-  </url><url>
+    <lastmod>2026-05-29T00:00:00&#43;00:00</lastmod>
+  </url>
+  <url>
     <loc>https://peabrane.github.io/tags/simulation/</loc>
-    <lastmod>2026-05-29T00:00:00+00:00</lastmod>
-  </url><url>
+    <lastmod>2026-05-29T00:00:00&#43;00:00</lastmod>
+  </url>
+  <url>
     <loc>https://peabrane.github.io/tags/monte-carlo/</loc>
-    <lastmod>2026-02-21T00:00:00+00:00</lastmod>
-  </url><url>
+    <lastmod>2026-02-21T00:00:00&#43;00:00</lastmod>
+  </url>
+  <url>
     <loc>https://peabrane.github.io/post/peapods/</loc>
-    <lastmod>2026-02-21T00:00:00+00:00</lastmod>
-  </url><url>
+    <lastmod>2026-02-21T00:00:00&#43;00:00</lastmod>
+  </url>
+  <url>
     <loc>https://peabrane.github.io/post/flash-indexer/</loc>
-    <lastmod>2026-02-01T00:00:00+00:00</lastmod>
-  </url><url>
+    <lastmod>2026-02-01T00:00:00&#43;00:00</lastmod>
+  </url>
+  <url>
     <loc>https://peabrane.github.io/post/dynamo/</loc>
-    <lastmod>2025-10-01T00:00:00+00:00</lastmod>
-  </url><url>
+    <lastmod>2025-10-01T00:00:00&#43;00:00</lastmod>
+  </url>
+  <url>
     <loc>https://peabrane.github.io/tags/deep-learning/</loc>
-    <lastmod>2025-01-15T00:00:00+00:00</lastmod>
-  </url><url>
+    <lastmod>2025-01-15T00:00:00&#43;00:00</lastmod>
+  </url>
+  <url>
     <loc>https://peabrane.github.io/tags/edge-ai/</loc>
-    <lastmod>2025-01-15T00:00:00+00:00</lastmod>
-  </url><url>
+    <lastmod>2025-01-15T00:00:00&#43;00:00</lastmod>
+  </url>
+  <url>
     <loc>https://peabrane.github.io/tags/state-space-models/</loc>
-    <lastmod>2025-01-15T00:00:00+00:00</lastmod>
-  </url><url>
+    <lastmod>2025-01-15T00:00:00&#43;00:00</lastmod>
+  </url>
+  <url>
     <loc>https://peabrane.github.io/post/tenns/</loc>
-    <lastmod>2025-01-15T00:00:00+00:00</lastmod>
-  </url><url>
+    <lastmod>2025-01-15T00:00:00&#43;00:00</lastmod>
+  </url>
+  <url>
     <loc>https://peabrane.github.io/tags/mashup/</loc>
-    <lastmod>2023-11-10T00:00:00+00:00</lastmod>
-  </url><url>
+    <lastmod>2023-11-10T00:00:00&#43;00:00</lastmod>
+  </url>
+  <url>
     <loc>https://peabrane.github.io/comps/</loc>
-    <lastmod>2023-11-10T00:00:00+00:00</lastmod>
-  </url><url>
+    <lastmod>2023-11-10T00:00:00&#43;00:00</lastmod>
+  </url>
+  <url>
     <loc>https://peabrane.github.io/comps/stay_gold/</loc>
-    <lastmod>2023-11-10T00:00:00+00:00</lastmod>
-  </url><url>
+    <lastmod>2023-11-10T00:00:00&#43;00:00</lastmod>
+  </url>
+  <url>
     <loc>https://peabrane.github.io/post/glass/</loc>
-    <lastmod>2020-08-12T00:00:00+00:00</lastmod>
-  </url><url>
+    <lastmod>2020-08-12T00:00:00&#43;00:00</lastmod>
+  </url>
+  <url>
     <loc>https://peabrane.github.io/comps/lofi/</loc>
-    <lastmod>2020-07-13T00:00:00+00:00</lastmod>
-  </url><url>
+    <lastmod>2020-07-13T00:00:00&#43;00:00</lastmod>
+  </url>
+  <url>
     <loc>https://peabrane.github.io/tags/lofi/</loc>
-    <lastmod>2020-07-13T00:00:00+00:00</lastmod>
-  </url><url>
+    <lastmod>2020-07-13T00:00:00&#43;00:00</lastmod>
+  </url>
+  <url>
     <loc>https://peabrane.github.io/poems/</loc>
-    <lastmod>2020-07-01T00:00:00+00:00</lastmod>
-  </url><url>
+    <lastmod>2020-07-01T00:00:00&#43;00:00</lastmod>
+  </url>
+  <url>
     <loc>https://peabrane.github.io/tags/poems/</loc>
-    <lastmod>2020-07-01T00:00:00+00:00</lastmod>
-  </url><url>
+    <lastmod>2020-07-01T00:00:00&#43;00:00</lastmod>
+  </url>
+  <url>
     <loc>https://peabrane.github.io/poems/tempo/</loc>
-    <lastmod>2020-07-01T00:00:00+00:00</lastmod>
-  </url><url>
+    <lastmod>2020-07-01T00:00:00&#43;00:00</lastmod>
+  </url>
+  <url>
     <loc>https://peabrane.github.io/poems/leaf/</loc>
-    <lastmod>2020-06-15T00:00:00+00:00</lastmod>
-  </url><url>
+    <lastmod>2020-06-15T00:00:00&#43;00:00</lastmod>
+  </url>
+  <url>
     <loc>https://peabrane.github.io/poems/black/</loc>
-    <lastmod>2020-06-01T00:00:00+00:00</lastmod>
-  </url><url>
+    <lastmod>2020-06-01T00:00:00&#43;00:00</lastmod>
+  </url>
+  <url>
     <loc>https://peabrane.github.io/tags/memory/</loc>
-    <lastmod>2020-03-15T00:00:00+00:00</lastmod>
-  </url><url>
+    <lastmod>2020-03-15T00:00:00&#43;00:00</lastmod>
+  </url>
+  <url>
     <loc>https://peabrane.github.io/post/memory/</loc>
-    <lastmod>2020-03-15T00:00:00+00:00</lastmod>
-  </url><url>
+    <lastmod>2020-03-15T00:00:00&#43;00:00</lastmod>
+  </url>
+  <url>
     <loc>https://peabrane.github.io/tags/composition/</loc>
-    <lastmod>2019-11-05T00:00:00+00:00</lastmod>
-  </url><url>
+    <lastmod>2019-11-05T00:00:00&#43;00:00</lastmod>
+  </url>
+  <url>
     <loc>https://peabrane.github.io/comps/opus_3/</loc>
-    <lastmod>2019-11-05T00:00:00+00:00</lastmod>
-  </url><url>
+    <lastmod>2019-11-05T00:00:00&#43;00:00</lastmod>
+  </url>
+  <url>
     <loc>https://peabrane.github.io/tags/piano/</loc>
-    <lastmod>2019-11-05T00:00:00+00:00</lastmod>
-  </url><url>
+    <lastmod>2019-11-05T00:00:00&#43;00:00</lastmod>
+  </url>
+  <url>
     <loc>https://peabrane.github.io/tags/criminology/</loc>
-    <lastmod>2019-09-01T00:00:00+00:00</lastmod>
-  </url><url>
+    <lastmod>2019-09-01T00:00:00&#43;00:00</lastmod>
+  </url>
+  <url>
     <loc>https://peabrane.github.io/post/deterrence/</loc>
-    <lastmod>2019-09-01T00:00:00+00:00</lastmod>
-  </url><url>
+    <lastmod>2019-09-01T00:00:00&#43;00:00</lastmod>
+  </url>
+  <url>
     <loc>https://peabrane.github.io/comps/happy_birthday/</loc>
-    <lastmod>2019-07-17T00:00:00+00:00</lastmod>
-  </url><url>
+    <lastmod>2019-07-17T00:00:00&#43;00:00</lastmod>
+  </url>
+  <url>
     <loc>https://peabrane.github.io/tags/frustration/</loc>
-    <lastmod>2019-03-01T00:00:00+00:00</lastmod>
-  </url><url>
+    <lastmod>2019-03-01T00:00:00&#43;00:00</lastmod>
+  </url>
+  <url>
     <loc>https://peabrane.github.io/post/rbm/</loc>
-    <lastmod>2019-03-01T00:00:00+00:00</lastmod>
-  </url><url>
+    <lastmod>2019-03-01T00:00:00&#43;00:00</lastmod>
+  </url>
+  <url>
     <loc>https://peabrane.github.io/tags/rbm/</loc>
-    <lastmod>2019-03-01T00:00:00+00:00</lastmod>
-  </url><url>
+    <lastmod>2019-03-01T00:00:00&#43;00:00</lastmod>
+  </url>
+  <url>
     <loc>https://peabrane.github.io/comps/debussy_tohoku/</loc>
-    <lastmod>2019-02-13T00:00:00+00:00</lastmod>
-  </url><url>
+    <lastmod>2019-02-13T00:00:00&#43;00:00</lastmod>
+  </url>
+  <url>
     <loc>https://peabrane.github.io/comps/opus_2/</loc>
-    <lastmod>2018-09-08T00:00:00+00:00</lastmod>
-  </url><url>
+    <lastmod>2018-09-08T00:00:00&#43;00:00</lastmod>
+  </url>
+  <url>
     <loc>https://peabrane.github.io/comps/opus_1/</loc>
-    <lastmod>2017-04-29T00:00:00+00:00</lastmod>
-  </url><url>
+    <lastmod>2017-04-29T00:00:00&#43;00:00</lastmod>
+  </url>
+  <url>
     <loc>https://peabrane.github.io/archives/</loc>
-  </url><url>
+  </url>
+  <url>
     <loc>https://peabrane.github.io/cv/</loc>
-  </url><url>
-    <loc>https://peabrane.github.io/publications/</loc>
-  </url><url>
+  </url>
+  <url>
     <loc>https://peabrane.github.io/search/</loc>
-  </url><url>
+  </url>
+  <url>
     <loc>https://peabrane.github.io/links/</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/swap-rank-error.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/macroscopic-flips.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/signed-repunits.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/prime-pair-digits.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/collatz-differences.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/modular-crossing.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/diffuse-retrieval.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/arithmetic-tensor-geometry.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/crossing-cancellation.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/random-cluster-fluctuations.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/continuous-q-reweighting.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/percolation-local-tilts.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/quantum-echoes.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/fk-radial-spectrum.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/fk-ising-pairing.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/at-most-two-infinite-blue-clusters-in-the-cmr-representation-of-the-edwards-anderson-spin-glass.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/fk-operator-products.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/dancing-with-frustration-short-range-ising-spin-glasses-what-is-proved-what-is-believed-and-where-proofs-break.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/css-ising-pathwidth.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/fk-cluster-measures.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/green-s-function-windings-are-not-phase-invariants-in-interacting-fermion-chains.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/no-infinite-cluster-at-criticality-for-long-range-percolation-with-fast-decaying-interactions.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/potts-four-state-logarithms.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/weighted-wheel-forests.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/percolation-stress.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/four-state-potts-cft.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/three-state-potts-cft.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/fk-thermal-logarithms.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/what-the-objective-identifies-coarse-couplings-exponents-and-geometry-in-neural-renormalization-group-and-machine-learned-holography.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/four-alternating-fk-arms-from-convergence-of-a-single-chordal-interface.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/free-boundary-fk-loops-in-a-square-from-whole-plane-convergence.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/six-alternating-arms-for-the-critical-three-state-random-cluster-model.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/a-local-parity-criterion-for-site-disorder-chaos-on-hypergraphs.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/a-sharp-threshold-for-logical-support-in-the-hexagonal-color-code.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/circuits-and-replica-correlations-in-finite-gaussian-ising-systems.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/connect-four-reachability-without-monochromatic-triples.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/cutoff-loss-and-finite-cluster-radius-in-supercritical-long-range-percolation.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/exponential-decay-of-squared-correlations-in-gaussian-ising-spin-glasses.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/a-sharp-variance-bound-from-perimeter-control-and-a-finite-size-test-for-spin-glass-order.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/a-three-replica-bound-for-predicting-overlaps-in-gaussian-spin-glasses.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/stationary-spin-sample.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/alternating-fk-arms-and-repeated-crossings-by-a-chordal-interface.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/boundary-contact-of-crossing-clusters-in-a-critical-fk-square.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/conditional-mixing-of-stationary-random-fields-under-noisy-observations-in-two-dimensions.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/entropic-self-transport-gaussian-observations-and-the-pinsker-factor.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/few-surrounding-loops-in-the-critical-planar-random-cluster-model.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/information-across-two-boundaries-in-a-gaussian-spin-glass.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/joint-concavity-of-gaussian-spin-glass-pressure-in-the-interaction-variances.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/link-overlap-under-vanishing-disorder-noise-in-the-edwards-anderson-model.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/near-optimal-quantum-block-decoding-from-logical-parities.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/predicting-a-missing-energy-level-in-the-planar-edwards-anderson-model.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/predicting-a-spin-glass-from-noisy-couplings.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/pspace-hardness-of-generalized-oware-with-zero-initial-scores.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/resampling-separated-bonds-and-site-overlap-in-the-two-dimensional-edwards-anderson-model.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/signed-and-unsigned-contacts-between-blue-clusters-in-the-two-dimensional-edwards-anderson-model.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/singularity-and-recovery-of-gibbs-states-in-the-edwards-anderson-model.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/spatial-averages-in-the-edwards-anderson-model-with-correlated-gaussian-disorders.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/spin-glass-order-forces-a-bond-response-to-weak-fields-in-two-dimensions.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/sublinear-information-across-a-planar-ising-annulus.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/uniform-boundary-comparison-in-the-planar-gaussian-spin-glass.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/a-scaling-window-at-fixed-mean-reliability-for-concatenated-binary-coset-codes.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/bond-point-to-set-correlations-and-spin-glass-order-in-two-dimensions.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/link-pressure-and-bond-noise-in-the-two-dimensional-edwards-anderson-model.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/pole-stiffness-and-bulk-spin-glass-order-on-hierarchical-diamonds.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/site-overlap-forces-link-fluctuations-in-the-two-dimensional-edwards-anderson-model.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/uniform-decorrelation-on-logarithmic-width-ising-spin-glass-strips.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/certified-bit-flip-thresholds-for-the-concatenated-steane-code.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/exponential-and-extremal-nishimori-comparisons-for-binary-ising-disorder.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/maximizing-level-counts-for-coulomb-riesz-means-near-exponent-one.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/sharp-commutator-remainders-for-refined-bmv-word-means.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/a-positive-pauli-threshold-for-the-toric-code-at-every-erasure-rate-below-one-half.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/a-stochastic-order-for-gaussian-ising-cut-energies-across-the-nishimori-tilt.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/absolutely-continuous-spectrum-for-weakly-disordered-anderson-models-with-finite-range-hopping.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/convergence-of-lattice-nesting-fields-to-the-cle-nesting-field-critical-percolation-and-the-critical-random-cluster-model.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/coupling-monotonicity-of-the-glauber-spectral-gap-fails-in-a-uniform-field.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/disorder-bounded-below-rounds-the-high-layering-transitions-of-two-dimensional-sos-wetting.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/exponential-decay-of-correlations-in-the-ordered-phase-of-the-blume-capel-model.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/failure-of-nishimori-domination-for-cut-energies-in-the-fair-j-ising-model.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/mean-field-critical-behaviour-of-site-percolation-on-nonamenable-quasi-transitive-graphs.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/multi-point-connectivity-localization-for-the-critical-four-state-random-cluster-model.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/multi-point-spin-correlations-of-the-critical-four-state-random-cluster-model-on-bi-periodic-isoradial-graphs.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/orbit-normalized-two-point-connectivity-of-the-critical-four-state-random-cluster-model-on-bi-periodic-isoradial-graphs.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/parity-quotients-for-two-square-ice-heights.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/plane-graphs-that-are-fragile-for-mirrors-at-every-p-below-1-2.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/positive-temperature-spin-glass-order-on-the-three-branch-migdal-kadanoff-lattice-with-odd-integer-couplings.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/quenched-mixing-of-random-walk-on-supercritical-dynamical-percolation-for-every-p-p-c.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/rapid-mixing-of-path-integral-monte-carlo-for-the-two-dimensional-transverse-field-ising-model-throughout-the-disordered-phase-and-in-every-nonzero-longitudinal-field.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/sandpile-avalanches-on-periodic-plane-graphs-are-finite.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/sharp-constants-for-riesz-means-of-the-three-dimensional-coulomb-hamiltonian-below-the-critical-exponent.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/spin-glass-order-for-j-couplings-on-migdal-kadanoff-lattices-with-many-branches.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/the-deformed-fredkin-chain-is-gapped-for-every-area-weight-below-one.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/the-learnability-boundary-of-the-d-1-quantum-planted-xor-tree-and-of-the-classical-planted-xor.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/the-weighted-cheeger-constant-does-not-bound-the-heaviness-threshold.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/zero-temperature-and-noisy-field-magnetic-field-chaos-in-xy-gauge-glasses-for-d-4.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/planar-random-cluster-thermal-exponents.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/critical-ising-one-arm-decay.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/the-backbone-exponent-of-planar-random-cluster-models.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/critical-site-percolation-dies-on-almost-every-quasi-transitive-graph.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/exponential-boundary-decay-at-almost-every-uniform-field-in-the-finite-range-two-dimensional-random-field-ising-model.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/forcing-lines-in-generalized-connect-four-are-fixed-parameter-tractable-in-width-and-in-depth.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/module-sivp-reduces-quantumly-to-module-lwe-with-a-square-root-dependence-on-the-noise-rate.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/the-generalized-morris-game-is-exptime-complete.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/two-list-disjointness-and-multiset-equality-need-superlinear-circuits.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/vacancy-percolation-at-the-critical-points-of-the-planar-blume-capel-model-an-explicit-first-order-range-a-trichotomy-and-openness.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/go-with-situational-superko-and-a-succinct-history-is-expspace-complete-and-tight-all-ko-superko-games-are-in-pspace.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/tetris-three-rows.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/tetris-two-rows.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/approximate-search-svp-on-module-lattices-reduces-quantumly-to-module-lwe.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/exterior-powers-of-semistable-hermitian-lattices-of-rank-five.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/hermite-svp-on-module-lattices-reduces-quantumly-to-module-lwe-with-a-square-root-dependence-on-the-noise-rate.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/maximal-slopes-of-exterior-powers-and-weyl-modules-of-hermitian-lattices.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/offline-dr-mario-is-np-complete.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/public-key-encryption-from-the-densest-sublattice-problem-within-o-n-classically.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/the-barnes-wall-lattices-are-the-only-lattices-of-rank-at-least-2-with-a-spanning-2-group-p-x-x.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/the-generalized-morris-game-is-pspace-hard.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/worst-case-to-average-case-reductions-for-ideal-and-module-lattices-without-the-extended-riemann-hypothesis.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/planar-field-ising-and-3-and-4-state-potts-polynomials-and-the-third-replica-moment-of-the-2d-edwards-anderson-model-are-vnp-hard.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/planar-ising-and-perfect-matching-polynomials-need-n-9-8-operations.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/publications/strict-upper-bounds-for-the-asymptotic-rank-of-odd-cycle-tensors.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/repairs-around-masullo-s-bounded-biorthogonal-step-a-consolidated-account.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/the-ghz-distillation-rate-of-the-bell-triangle.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/an-exposition-of-proof-techniques-in-mathematical-physics-lattice-models-percolation-and-disorder.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/blue-cluster-density-imbalance-characterizes-overlap-order-in-the-edwards-anderson-spin-glass.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/a-roadmap-of-the-claimed-lean-proof-of-the-riemann-hypothesis-and-grh-for-dirichlet-l-functions.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/a-three-qubit-counterexample-to-the-non-rotated-petz-recovery-bound-for-conditional-mutual-information.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/cutoff-for-the-infinite-temperature-davies-dynamics-of-the-toric-code.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/overlap-lee-yang-zeros-for-signed-ising-models.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/quenched-and-annealed-free-energies-of-the-quantum-sherrington-kirkpatrick-model-beyond-1.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/the-bulk-alternating-six-arm-exponent-of-critical-fk-ising-and-an-interior-three-curve-estimate-for-multiple-sle.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/the-critical-point-of-the-born-rule-measurement-induced-transition-on-dynamical-quantum-trees.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/strict-monotonicity-and-local-slope-bounds-for-the-blume-capel-critical-curve.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/a-threshold-separation-between-maximum-likelihood-and-minimum-weight-decoding-with-uniform-tie-breaking.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/finite-depth-posterior-law-and-bayes-accuracy-in-the-critical-window-of-a-planted-3-sat-tree.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/fixed-order-particle-marginals-do-not-determine-the-hall-conductance.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/the-bulk-alternating-four-arm-exponent-of-critical-fk-ising.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/critical-long-range-percolation-with-logarithmically-enhanced-interactions.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/coulomb-gas-identities-for-conformal-loop-ensembles-and-lattice-three-point-nesting.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/spin-correlations-and-the-magnetization-field-of-the-critical-three-state-potts-model.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/uniqueness-of-the-zero-slope-phase-in-the-antiferroelectric-six-vertex-model.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/an-explicit-rate-for-the-critical-one-arm-probability-of-bernoulli-percolation.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/critical-poisson-boolean-percolation.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/closing-the-identification-step-in-the-gff-limit-uniqueness-of-the-zero-slope-six-vertex-phase-for-1-1-2.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/publications/kernel-transport-support-a-unified-prescription-for-attention-state-space-and-delta-rule-sequence-mixers.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/six-vertex-phases-at-interior-slopes-uniqueness-at-irrational-slopes-for-1-2-and-at-every-interior-slope-for-0-1-2.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/atoms-and-critical-droplets-of-zero-temperature-edwards-anderson-metastates.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/boundary-sensitivity-of-edwards-anderson-ground-states-near-a-parallel-face.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/pseudo-rungs-on-a-single-domain-wall-and-other-results-on-two-dimensional-edwards-anderson-ground-states.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/annulus-crossings-and-partner-distances-in-two-dimensional-edwards-anderson-ground-states.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/peapods-a-rust-accelerated-monte-carlo-package-for-ising-and-xy-spin-systems.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/publications/some-results-on-periodic-antiperiodic-domain-walls-in-edwards-anderson-ground-states.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/publications/the-massive-phase-of-the-two-dimensional-heisenberg-model-is-stable-under-small-anisotropy.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/the-zero-temperature-edwards-anderson-model-on-strips-and-cylinders.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/publications/upper-deviations-of-the-sherrington-kirkpatrick-free-energy-the-fifth-order-law-and-the-onset-of-constrained-parisi-measures.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/a-gapped-one-particle-density-matrix-does-not-determine-the-topological-phase.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/comment-on-unraveling-a-cavity-induced-molecular-polarization-mechanism-from-collective-vibrational-strong-coupling.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/exponential-decay-in-two-dimensional-vector-spin-glasses-with-at-least-four-components.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/full-replica-symmetry-breaking-at-zero-temperature-and-below-the-critical-temperature-for-near-sherrington-kirkpatrick-mixtures.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/log-sobolev-inequality-for-two-dimensional-lattice-gauge-theories-at-all-couplings-including-u-1-and-u-n.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/trails-with-a-loop-in-transitive-graphs-an-answer-to-a-question-of-grimmett.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/upper-bounds-on-the-random-k-sat-threshold-for-k-4-5-6-7-from-exact-interpolation-certificates.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/a-computer-assisted-sufficient-condition-for-edwards-anderson-order-in-the-square-lattice-j-model.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/the-joint-gluing-inequality-in-the-language-of-green-s-functions-an-exposition-of-a-proof-by-openai.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/an-effective-conductance-bound-for-the-arboreal-gas.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/exact-frustration-cancellation-and-uniqueness-at-all-positive-temperatures-for-diluted-j-spin-glasses-slightly-above-the-percolation-threshold.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/what-a-planted-solution-gives-away-known-energies-hard-witnesses-and-planted-spin-glasses-on-the-cubic-lattice.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/exponential-t-count-hardness-and-stabilizer-rank-from-syndrome-decoding.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/log-concavity-and-kesten-stigum-tightness-for-planted-3-sat-broadcasts.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/publications/low-degree-hardness-of-recovery-below-the-kesten-stigum-threshold-in-planted-3-sat.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/nonuniqueness-of-site-percolation-on-nonamenable-quasi-transitive-graphs.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/uniform-displacement-bounds-and-gibbs-limits-for-periodic-one-dimensional-riesz-gases.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/percolation-seeds-to-infinity.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/publications/tap-states-at-upper-deviations-of-the-free-energy-existence-localization-and-marginal-stability-in-ising-spin-glasses.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/publications/towards-the-spin-glass-transition-in-finite-dimensions-via-blue-percolation.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/publications/vertical-and-reentrant-ferromagnetic-boundaries-below-the-nishimori-point.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/publications/positive-temperature-spin-glass-order-on-the-three-dimensional-migdal-kadanoff-lattice.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/publications/macroscopic-freezing-of-a-vector-gaussian-free-field-conditioned-to-avoid-a-ball.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/publications/critical-and-near-critical-influence-bounds-for-ferromagnetic-ising-models.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/publications/correlation-comparisons-and-critical-curves-for-disordered-xy-models.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/publications/disorder-transfer-for-the-critical-sk-overlap-law.html</loc>
   </url>
 </urlset>
