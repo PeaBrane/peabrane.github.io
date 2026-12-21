@@ -1,11 +1,11 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://peabrane.github.io/publications/</loc>
-    <lastmod>2026-12-19T00:00:00&#43;00:00</lastmod>
+    <lastmod>2026-12-20T00:00:00&#43;00:00</lastmod>
   </url>
   <url>
     <loc>https://peabrane.github.io/</loc>
-    <lastmod>2026-12-19T00:00:00&#43;00:00</lastmod>
+    <lastmod>2026-12-20T00:00:00&#43;00:00</lastmod>
   </url>
   <url>
     <loc>https://peabrane.github.io/post/statmech-lean/</loc>
@@ -374,6 +374,30 @@
   </url>
   <url>
     <loc>https://peabrane.github.io/links/</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/entropy-fluctuations-random-tunneling.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/quantum-spin-energy-central-limit-theorem.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/edwards-anderson-energy-fluctuations.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/low-energy-configurations-gaussian-spin-glass.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/kitaev-honeycomb-low-frequency-spin-weight.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/random-defect-energies-toric-code.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/single-site-critical-droplets-edwards-anderson.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/transverse-field-spin-glass-growing-girth.html</loc>
   </url>
   <url>
     <loc>https://peabrane.github.io/files/swap-rank-error.html</loc>
