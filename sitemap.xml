@@ -1,11 +1,11 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://peabrane.github.io/publications/</loc>
-    <lastmod>2026-12-20T00:00:00&#43;00:00</lastmod>
+    <lastmod>2026-12-21T00:00:00&#43;00:00</lastmod>
   </url>
   <url>
     <loc>https://peabrane.github.io/</loc>
-    <lastmod>2026-12-20T00:00:00&#43;00:00</lastmod>
+    <lastmod>2026-12-21T00:00:00&#43;00:00</lastmod>
   </url>
   <url>
     <loc>https://peabrane.github.io/post/statmech-lean/</loc>
@@ -374,6 +374,24 @@
   </url>
   <url>
     <loc>https://peabrane.github.io/links/</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/blue-percolation-in-dimension-six-by-sequential-forcing.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/modular-tensor-crossings-with-intermediate-observations.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/one-bit-through-a-macroscopic-interval-of-shells.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/recovering-persistent-labels-from-two-step-entropy-deficits.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/testing-the-bulk-bond-response-on-a-single-row-in-the-edwards-anderson-model.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/two-step-losses-and-tail-separation-in-nonhomogeneous-chains.html</loc>
   </url>
   <url>
     <loc>https://peabrane.github.io/files/chaotic-size-dependence-stationary-pair.html</loc>
