@@ -376,10 +376,16 @@
     <loc>https://peabrane.github.io/links/</loc>
   </url>
   <url>
+    <loc>https://peabrane.github.io/files/chaotic-size-dependence-stationary-pair.html</loc>
+  </url>
+  <url>
     <loc>https://peabrane.github.io/files/entropy-fluctuations-random-tunneling.html</loc>
   </url>
   <url>
     <loc>https://peabrane.github.io/files/quantum-spin-energy-central-limit-theorem.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/gaussian-edwards-anderson-queries-droplets.html</loc>
   </url>
   <url>
     <loc>https://peabrane.github.io/files/edwards-anderson-energy-fluctuations.html</loc>
@@ -398,6 +404,9 @@
   </url>
   <url>
     <loc>https://peabrane.github.io/files/transverse-field-spin-glass-growing-girth.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/undecidable-contour-closure.html</loc>
   </url>
   <url>
     <loc>https://peabrane.github.io/files/swap-rank-error.html</loc>
