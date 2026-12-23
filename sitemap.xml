@@ -1,10 +1,38 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://peabrane.github.io/post/rattle-ising/</loc>
+    <lastmod>2026-12-22T00:00:00&#43;00:00</lastmod>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/tags/formal-verification/</loc>
+    <lastmod>2026-12-22T00:00:00&#43;00:00</lastmod>
+  </url>
+  <url>
     <loc>https://peabrane.github.io/publications/</loc>
     <lastmod>2026-12-22T00:00:00&#43;00:00</lastmod>
   </url>
   <url>
+    <loc>https://peabrane.github.io/tags/monte-carlo/</loc>
+    <lastmod>2026-12-22T00:00:00&#43;00:00</lastmod>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/post/</loc>
+    <lastmod>2026-12-22T00:00:00&#43;00:00</lastmod>
+  </url>
+  <url>
     <loc>https://peabrane.github.io/</loc>
+    <lastmod>2026-12-22T00:00:00&#43;00:00</lastmod>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/tags/rust/</loc>
+    <lastmod>2026-12-22T00:00:00&#43;00:00</lastmod>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/tags/spin-glass/</loc>
+    <lastmod>2026-12-22T00:00:00&#43;00:00</lastmod>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/tags/</loc>
     <lastmod>2026-12-22T00:00:00&#43;00:00</lastmod>
   </url>
   <url>
@@ -24,15 +52,7 @@
     <lastmod>2026-12-16T18:29:00-08:00</lastmod>
   </url>
   <url>
-    <loc>https://peabrane.github.io/post/</loc>
-    <lastmod>2026-12-16T18:29:00-08:00</lastmod>
-  </url>
-  <url>
     <loc>https://peabrane.github.io/tags/statistical-mechanics/</loc>
-    <lastmod>2026-12-16T18:29:00-08:00</lastmod>
-  </url>
-  <url>
-    <loc>https://peabrane.github.io/tags/</loc>
     <lastmod>2026-12-16T18:29:00-08:00</lastmod>
   </url>
   <url>
@@ -156,10 +176,6 @@
     <lastmod>2026-11-08T00:00:00&#43;00:00</lastmod>
   </url>
   <url>
-    <loc>https://peabrane.github.io/tags/spin-glass/</loc>
-    <lastmod>2026-11-08T00:00:00&#43;00:00</lastmod>
-  </url>
-  <url>
     <loc>https://peabrane.github.io/post/gluing-green-functions/</loc>
     <lastmod>2026-11-08T00:00:00&#43;00:00</lastmod>
   </url>
@@ -216,10 +232,6 @@
     <lastmod>2026-07-20T00:00:00&#43;00:00</lastmod>
   </url>
   <url>
-    <loc>https://peabrane.github.io/tags/rust/</loc>
-    <lastmod>2026-07-20T00:00:00&#43;00:00</lastmod>
-  </url>
-  <url>
     <loc>https://peabrane.github.io/post/dynosim/</loc>
     <lastmod>2026-05-29T00:00:00&#43;00:00</lastmod>
   </url>
@@ -230,10 +242,6 @@
   <url>
     <loc>https://peabrane.github.io/tags/simulation/</loc>
     <lastmod>2026-05-29T00:00:00&#43;00:00</lastmod>
-  </url>
-  <url>
-    <loc>https://peabrane.github.io/tags/monte-carlo/</loc>
-    <lastmod>2026-02-21T00:00:00&#43;00:00</lastmod>
   </url>
   <url>
     <loc>https://peabrane.github.io/post/peapods/</loc>

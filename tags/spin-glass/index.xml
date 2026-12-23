@@ -11,8 +11,15 @@
     </image>
     <generator>Hugo -- 0.170.1</generator>
     <language>en</language>
-    <lastBuildDate>Sun, 08 Nov 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://peabrane.github.io/tags/spin-glass/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Every spin is right and the energy is wrong</title>
+      <link>https://peabrane.github.io/post/rattle-ising/</link>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://peabrane.github.io/post/rattle-ising/</guid>
+      <description>How a missing factor of two survives a Monte Carlo trace, and what Rattle can prove from a seed to the final energy of an Ising lattice.</description>
+    </item>
     <item>
       <title>Dancing with frustration: a review of short-range Ising spin glasses</title>
       <link>https://peabrane.github.io/post/dancing-with-frustration/</link>

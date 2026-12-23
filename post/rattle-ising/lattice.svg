@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 592" width="720" height="740"
+     role="img" aria-labelledby="title desc">
+  <title id="title">One accepted spin flip across a periodic boundary</title>
+  <desc id="desc">
+    The columns of a four-by-three lattice are shown in order 3, 0, 1, 2.
+    From column 0, the previous column is 3 and the next is 1.
+    The spin at (0, 1) is −1. With all couplings +1 its four +1 neighbors
+    give field 4. Accepting the flip sets the spin to +1. The gain is 4,
+    the change in −H is +8 and the change in magnetization is +2.
+  </desc>
+  <style>
+    .ink { fill: #1e2a30; }
+    .call { font-weight: bold; font-size: 21px; }
+    .label { font-family: Inter, -apple-system, "Segoe UI", sans-serif; font-size: 18px; }
+    .paper { fill: #fff; }
+    .grid { stroke: #d2dcdd; stroke-width: 1.6; }
+    .site { fill: #96a7ac; }
+    .muted { fill: #53636a; }
+    .seam { stroke: #667981; stroke-width: 2; stroke-dasharray: 5 5; }
+    .bond { stroke: #11675f; stroke-width: 5; }
+    .neighbor { fill: #d4f2e9; stroke: #11675f; stroke-width: 2.5; }
+    .green { fill: #11675f; font-weight: bold; }
+    .target { fill: #a1340f; }
+    .rust { fill: #a1340f; font-weight: bold; }
+    .white { fill: white; }
+    @media (prefers-color-scheme: dark) {
+      :root { color-scheme: dark; }
+      .ink { fill: #f0f1f2; }
+      .paper { fill: #25272b; }
+      .grid { stroke: #50585e; }
+      .site { fill: #818d95; }
+      .muted { fill: #b4c1c8; }
+      .seam { stroke: #a3b3bc; }
+      .bond, .neighbor { stroke: #83d5c5; }
+      .neighbor { fill: #193f3a; }
+      .green { fill: #83d5c5; }
+      .rust { fill: #ffac88; }
+    }
+  </style>
+
+  <g class="ink" font-family="Menlo, Consolas, DejaVu Sans Mono, monospace" font-size="19">
+    <rect class="paper" width="576" height="592"/>
+    <text class="call" x="27" y="36">adjacent(0, 4) → (1, 3)</text>
+    <text class="muted" text-anchor="end" x="549" y="36">J = +1</text>
+
+    <!-- Cut the torus between columns 2 and 3 to keep the 3–0 bond intact. -->
+    <g text-anchor="middle">
+      <text x="126" y="78" class="green">prev=3</text>
+      <text x="238" y="78" class="rust">pos=0</text>
+      <text x="350" y="78" class="green">next=1</text>
+      <text x="462" y="78" class="muted">x=2</text>
+      <text x="46" y="128" class="muted">y=0</text>
+      <text x="46" y="233" class="muted">y=1</text>
+      <text x="46" y="338" class="muted">y=2</text>
+    </g>
+    <path class="grid" d="M82 121H516 M82 226H516 M82 331H516
+                           M126 96V362 M238 96V362 M350 96V362 M462 96V362"/>
+    <g class="site">
+      <circle cx="126" cy="121" r="6"/>
+      <circle cx="350" cy="121" r="6"/>
+      <circle cx="462" cy="121" r="6"/>
+      <circle cx="462" cy="226" r="6"/>
+      <circle cx="126" cy="331" r="6"/>
+      <circle cx="350" cy="331" r="6"/>
+      <circle cx="462" cy="331" r="6"/>
+    </g>
+    <path class="seam" d="M182 90V156 M182 188V362"/>
+    <text class="muted label" text-anchor="middle" x="182" y="177">wrap</text>
+    <path class="bond" d="M126 226H350 M238 121V331"/>
+    <g class="neighbor">
+      <circle cx="126" cy="226" r="24"/>
+      <circle cx="350" cy="226" r="24"/>
+      <circle cx="238" cy="121" r="24"/>
+      <circle cx="238" cy="331" r="24"/>
+    </g>
+    <circle class="target" cx="238" cy="226" r="34"/>
+    <g text-anchor="middle">
+      <text class="green call" x="126" y="233">+1</text>
+      <text class="green call" x="350" y="233">+1</text>
+      <text class="green call" x="238" y="128">+1</text>
+      <text class="green call" x="238" y="338">+1</text>
+      <text class="white" x="238" y="221">spin</text>
+      <text class="white call" x="238" y="246">−1</text>
+    </g>
+
+    <path class="grid" d="M27 380H549"/>
+    <text class="call" x="27" y="417">flip(<tspan class="rust">−1</tspan>, <tspan class="green">4</tspan>, true)</text>
+    <text class="rust" x="549" y="417" text-anchor="end">new_spin = +1</text>
+    <g transform="translate(27 459)">
+      <text class="green">field</text>
+      <text x="188">1 + 1 + 1 + 1</text>
+      <text x="522" text-anchor="end" class="green">= +4</text>
+      <text y="36">gain</text>
+      <text x="188" y="36">−<tspan class="rust">spin</tspan> × <tspan class="green">field</tspan></text>
+      <text x="522" y="36" text-anchor="end">= +4</text>
+      <text y="72">interaction</text>
+      <text x="188" y="72">Δ(−H) = 2 × gain</text>
+      <text x="522" y="72" text-anchor="end">= +8</text>
+      <text y="108">magnetization</text>
+      <text x="188" y="108">ΔM = 1 − (−1)</text>
+      <text x="522" y="108" text-anchor="end">= +2</text>
+    </g>
+  </g>
+</svg>
