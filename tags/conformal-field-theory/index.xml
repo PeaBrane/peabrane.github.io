@@ -32,35 +32,35 @@
       <link>https://peabrane.github.io/post/fk-radial-spectrum/</link>
       <pubDate>Wed, 16 Dec 2026 09:00:06 -0800</pubDate>
       <guid>https://peabrane.github.io/post/fk-radial-spectrum/</guid>
-      <description>A common set of radial exponents governs the probabilities of prescribed cluster partitions for 1 ≤ q &amp;lt; 4.</description>
+      <description>Given the scaling limits of the point probabilities, a common set of radial exponents governs the probabilities of prescribed cluster partitions for 1 ≤ q &amp;lt; 4.</description>
     </item>
     <item>
       <title>Thermal degeneracy and logarithmic correlations in the critical random-cluster model</title>
       <link>https://peabrane.github.io/post/fk-thermal-logarithms/</link>
       <pubDate>Wed, 16 Dec 2026 09:00:05 -0800</pubDate>
       <guid>https://peabrane.github.io/post/fk-thermal-logarithms/</guid>
-      <description>A thermal coefficient for two pair connections and a family of exact cluster partitions that detect a logarithm for 1 &amp;lt; q &amp;lt; 4.</description>
+      <description>Given assumed transfer and Ward properties, a thermal coefficient for two pair connections and a family of exact cluster partitions that detect a logarithm for 1 &amp;lt; q &amp;lt; 4.</description>
     </item>
     <item>
       <title>Quadratic logarithms in the geometric sector of the four-state Potts model</title>
       <link>https://peabrane.github.io/post/potts-four-state-logarithms/</link>
       <pubDate>Wed, 16 Dec 2026 09:00:03 -0800</pubDate>
       <guid>https://peabrane.github.io/post/potts-four-state-logarithms/</guid>
-      <description>An exact six-point cluster partition detects a squared logarithm at dimension five and angular frequency three.</description>
+      <description>Given assumed properties of the connection probabilities, an exact six-point cluster partition detects a squared logarithm at dimension five and angular frequency three.</description>
     </item>
     <item>
       <title>The logarithmic stress partner of critical square-bond percolation</title>
       <link>https://peabrane.github.io/post/percolation-stress/</link>
       <pubDate>Wed, 16 Dec 2026 09:00:02 -0800</pubDate>
       <guid>https://peabrane.github.io/post/percolation-stress/</guid>
-      <description>A four-point connectivity detects the bulk coupling b = −5 in the paired space of square-bond percolation coefficients.</description>
+      <description>Given assumed transfer, Ward, comparison and continuity properties, a four-point connectivity detects the bulk coupling b = −5 in the paired space of square-bond percolation coefficients.</description>
     </item>
     <item>
       <title>Convergent operator products for planar random-cluster connectivities</title>
       <link>https://peabrane.github.io/post/fk-operator-products/</link>
       <pubDate>Wed, 16 Dec 2026 09:00:01 -0800</pubDate>
       <guid>https://peabrane.github.io/post/fk-operator-products/</guid>
-      <description>A summation theorem with exponentially small error when several groups of marked points approach one another at different speeds.</description>
+      <description>A conditional summation theorem with exponentially small error when several groups of marked points approach one another at different speeds.</description>
     </item>
   </channel>
 </rss>

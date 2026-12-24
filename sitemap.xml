@@ -387,6 +387,9 @@
     <loc>https://peabrane.github.io/files/papers/a-criterion-for-discontinuous-transitions-in-one-dimension.html</loc>
   </url>
   <url>
+    <loc>https://peabrane.github.io/files/fk-radial-spectrum.html</loc>
+  </url>
+  <url>
     <loc>https://peabrane.github.io/files/papers/an-interface-of-the-critical-three-state-potts-model-with-fixed-and-free-boundary-arcs.html</loc>
   </url>
   <url>
@@ -397,6 +400,12 @@
   </url>
   <url>
     <loc>https://peabrane.github.io/files/papers/continuity-of-the-magnetization-in-ising-chains-heavier-than-the-inverse-square.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/fk-operator-products.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/coulomb-gas-identities-for-conformal-loop-ensembles-and-lattice-three-point-nesting.html</loc>
   </url>
   <url>
     <loc>https://peabrane.github.io/files/papers/critical-random-cluster-loops-with-free-boundary-conditions-in-jordan-domains.html</loc>
@@ -414,6 +423,9 @@
     <loc>https://peabrane.github.io/files/papers/critical-three-state-potts-model-in-a-magnetic-field.html</loc>
   </url>
   <url>
+    <loc>https://peabrane.github.io/files/papers/free-boundary-fk-loops-in-a-square-from-whole-plane-convergence.html</loc>
+  </url>
+  <url>
     <loc>https://peabrane.github.io/files/fk-cluster-measures.html</loc>
   </url>
   <url>
@@ -427,6 +439,12 @@
   </url>
   <url>
     <loc>https://peabrane.github.io/files/papers/near-critical-percolation-and-the-minimal-spanning-tree-on-the-square-lattice.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/potts-four-state-logarithms.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/six-alternating-arms-for-the-critical-three-state-random-cluster-model.html</loc>
   </url>
   <url>
     <loc>https://peabrane.github.io/files/papers/spin-correlations-and-the-magnetization-field-of-the-critical-three-state-potts-model.html</loc>
@@ -444,7 +462,13 @@
     <loc>https://peabrane.github.io/files/papers/the-compact-boson-limit-of-the-critical-six-vertex-model-on-the-torus.html</loc>
   </url>
   <url>
+    <loc>https://peabrane.github.io/files/fk-connectivity-cft.html</loc>
+  </url>
+  <url>
     <loc>https://peabrane.github.io/files/papers/the-critical-potts-and-random-cluster-models-on-the-torus-finite-size-spectrum-and-homology-of-clusters.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/percolation-stress.html</loc>
   </url>
   <url>
     <loc>https://peabrane.github.io/files/papers/power-saving-for-mixed-differences-in-the-random-cluster-preprint.html</loc>
@@ -454,6 +478,9 @@
   </url>
   <url>
     <loc>https://peabrane.github.io/files/papers/the-time-constant-of-critical-first-passage-percolation-on-the-square-lattice.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/fk-thermal-logarithms.html</loc>
   </url>
   <url>
     <loc>https://peabrane.github.io/files/papers/transverse-correlations-of-the-xxz-chain-and-split-edges-in-the-critical-six-vertex-model.html</loc>
@@ -523,9 +550,6 @@
   </url>
   <url>
     <loc>https://peabrane.github.io/files/papers/testing-the-bulk-bond-response-on-a-single-row-in-the-edwards-anderson-model.html</loc>
-  </url>
-  <url>
-    <loc>https://peabrane.github.io/files/fk-connectivity-cft.html</loc>
   </url>
   <url>
     <loc>https://peabrane.github.io/files/papers/two-step-losses-and-tail-separation-in-nonhomogeneous-chains.html</loc>
@@ -603,16 +627,10 @@
     <loc>https://peabrane.github.io/files/quantum-echoes.html</loc>
   </url>
   <url>
-    <loc>https://peabrane.github.io/files/fk-radial-spectrum.html</loc>
-  </url>
-  <url>
     <loc>https://peabrane.github.io/files/fk-ising-pairing.html</loc>
   </url>
   <url>
     <loc>https://peabrane.github.io/files/at-most-two-infinite-blue-clusters-in-the-cmr-representation-of-the-edwards-anderson-spin-glass.html</loc>
-  </url>
-  <url>
-    <loc>https://peabrane.github.io/files/fk-operator-products.html</loc>
   </url>
   <url>
     <loc>https://peabrane.github.io/files/dancing-with-frustration-short-range-ising-spin-glasses-what-is-proved-what-is-believed-and-where-proofs-break.html</loc>
@@ -627,31 +645,16 @@
     <loc>https://peabrane.github.io/files/no-infinite-cluster-at-criticality-for-long-range-percolation-with-fast-decaying-interactions.html</loc>
   </url>
   <url>
-    <loc>https://peabrane.github.io/files/potts-four-state-logarithms.html</loc>
-  </url>
-  <url>
     <loc>https://peabrane.github.io/files/weighted-wheel-forests.html</loc>
   </url>
   <url>
-    <loc>https://peabrane.github.io/files/percolation-stress.html</loc>
-  </url>
-  <url>
     <loc>https://peabrane.github.io/files/four-state-potts-cft.html</loc>
-  </url>
-  <url>
-    <loc>https://peabrane.github.io/files/fk-thermal-logarithms.html</loc>
   </url>
   <url>
     <loc>https://peabrane.github.io/files/what-the-objective-identifies-coarse-couplings-exponents-and-geometry-in-neural-renormalization-group-and-machine-learned-holography.html</loc>
   </url>
   <url>
     <loc>https://peabrane.github.io/files/papers/four-alternating-fk-arms-from-convergence-of-a-single-chordal-interface.html</loc>
-  </url>
-  <url>
-    <loc>https://peabrane.github.io/files/papers/free-boundary-fk-loops-in-a-square-from-whole-plane-convergence.html</loc>
-  </url>
-  <url>
-    <loc>https://peabrane.github.io/files/papers/six-alternating-arms-for-the-critical-three-state-random-cluster-model.html</loc>
   </url>
   <url>
     <loc>https://peabrane.github.io/files/papers/a-local-parity-criterion-for-site-disorder-chaos-on-hypergraphs.html</loc>
@@ -958,9 +961,6 @@
   </url>
   <url>
     <loc>https://peabrane.github.io/files/papers/critical-long-range-percolation-with-logarithmically-enhanced-interactions.html</loc>
-  </url>
-  <url>
-    <loc>https://peabrane.github.io/files/papers/coulomb-gas-identities-for-conformal-loop-ensembles-and-lattice-three-point-nesting.html</loc>
   </url>
   <url>
     <loc>https://peabrane.github.io/files/papers/uniqueness-of-the-zero-slope-phase-in-the-antiferroelectric-six-vertex-model.html</loc>
