@@ -408,6 +408,12 @@
     <loc>https://peabrane.github.io/files/papers/gibbs-states-of-short-range-spin-glasses-in-the-half-plane-at-positive-temperature.html</loc>
   </url>
   <url>
+    <loc>https://peabrane.github.io/files/papers/multi-point-spin-correlations-of-the-critical-four-state-random-cluster-model-on-bi-periodic-isoradial-graphs.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/orbit-normalized-two-point-connectivity-of-the-critical-four-state-random-cluster-model-on-bi-periodic-isoradial-graphs.html</loc>
+  </url>
+  <url>
     <loc>https://peabrane.github.io/files/papers/percolation-with-regular-couplings-at-the-powers-of-two.html</loc>
   </url>
   <url>
@@ -421,6 +427,9 @@
   </url>
   <url>
     <loc>https://peabrane.github.io/files/percolation-stress.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/four-state-potts-cft.html</loc>
   </url>
   <url>
     <loc>https://peabrane.github.io/files/fk-thermal-logarithms.html</loc>
@@ -663,9 +672,6 @@
     <loc>https://peabrane.github.io/files/weighted-wheel-forests.html</loc>
   </url>
   <url>
-    <loc>https://peabrane.github.io/files/four-state-potts-cft.html</loc>
-  </url>
-  <url>
     <loc>https://peabrane.github.io/files/what-the-objective-identifies-coarse-couplings-exponents-and-geometry-in-neural-renormalization-group-and-machine-learned-holography.html</loc>
   </url>
   <url>
@@ -814,12 +820,6 @@
   </url>
   <url>
     <loc>https://peabrane.github.io/files/papers/multi-point-connectivity-localization-for-the-critical-four-state-random-cluster-model.html</loc>
-  </url>
-  <url>
-    <loc>https://peabrane.github.io/files/papers/multi-point-spin-correlations-of-the-critical-four-state-random-cluster-model-on-bi-periodic-isoradial-graphs.html</loc>
-  </url>
-  <url>
-    <loc>https://peabrane.github.io/files/papers/orbit-normalized-two-point-connectivity-of-the-critical-four-state-random-cluster-model-on-bi-periodic-isoradial-graphs.html</loc>
   </url>
   <url>
     <loc>https://peabrane.github.io/files/papers/parity-quotients-for-two-square-ice-heights.html</loc>
