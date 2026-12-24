@@ -384,19 +384,49 @@
     <loc>https://peabrane.github.io/links/</loc>
   </url>
   <url>
+    <loc>https://peabrane.github.io/files/fk-radial-spectrum.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/continuity-for-percolation-with-couplings-at-the-powers-of-two.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/fk-operator-products.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/coulomb-gas-identities-for-conformal-loop-ensembles-and-lattice-three-point-nesting.html</loc>
+  </url>
+  <url>
     <loc>https://peabrane.github.io/files/papers/electric-and-magnetic-charges-together-in-the-critical-six-vertex-model.html</loc>
   </url>
   <url>
     <loc>https://peabrane.github.io/files/papers/fixed-angle-estimates-for-rotational-invariance-of-critical-random-cluster-models-complete-proofs.html</loc>
   </url>
   <url>
+    <loc>https://peabrane.github.io/files/papers/free-boundary-fk-loops-in-a-square-from-whole-plane-convergence.html</loc>
+  </url>
+  <url>
     <loc>https://peabrane.github.io/files/papers/gibbs-states-of-short-range-spin-glasses-in-the-half-plane-at-positive-temperature.html</loc>
   </url>
   <url>
-    <loc>https://peabrane.github.io/files/papers/a-criterion-for-discontinuous-transitions-in-one-dimension.html</loc>
+    <loc>https://peabrane.github.io/files/papers/percolation-with-regular-couplings-at-the-powers-of-two.html</loc>
   </url>
   <url>
-    <loc>https://peabrane.github.io/files/fk-radial-spectrum.html</loc>
+    <loc>https://peabrane.github.io/files/potts-four-state-logarithms.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/six-alternating-arms-for-the-critical-three-state-random-cluster-model.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/fk-connectivity-cft.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/percolation-stress.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/fk-thermal-logarithms.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/a-criterion-for-discontinuous-transitions-in-one-dimension.html</loc>
   </url>
   <url>
     <loc>https://peabrane.github.io/files/papers/an-interface-of-the-critical-three-state-potts-model-with-fixed-and-free-boundary-arcs.html</loc>
@@ -408,16 +438,7 @@
     <loc>https://peabrane.github.io/files/papers/continuity-at-the-threshold-for-one-dimensional-percolation-heavier-than-the-inverse-square.html</loc>
   </url>
   <url>
-    <loc>https://peabrane.github.io/files/papers/continuity-for-percolation-with-couplings-at-the-powers-of-two.html</loc>
-  </url>
-  <url>
     <loc>https://peabrane.github.io/files/papers/continuity-of-the-magnetization-in-ising-chains-heavier-than-the-inverse-square.html</loc>
-  </url>
-  <url>
-    <loc>https://peabrane.github.io/files/fk-operator-products.html</loc>
-  </url>
-  <url>
-    <loc>https://peabrane.github.io/files/papers/coulomb-gas-identities-for-conformal-loop-ensembles-and-lattice-three-point-nesting.html</loc>
   </url>
   <url>
     <loc>https://peabrane.github.io/files/papers/critical-random-cluster-loops-with-free-boundary-conditions-in-jordan-domains.html</loc>
@@ -435,9 +456,6 @@
     <loc>https://peabrane.github.io/files/papers/critical-three-state-potts-model-in-a-magnetic-field.html</loc>
   </url>
   <url>
-    <loc>https://peabrane.github.io/files/papers/free-boundary-fk-loops-in-a-square-from-whole-plane-convergence.html</loc>
-  </url>
-  <url>
     <loc>https://peabrane.github.io/files/fk-cluster-measures.html</loc>
   </url>
   <url>
@@ -451,12 +469,6 @@
   </url>
   <url>
     <loc>https://peabrane.github.io/files/papers/near-critical-percolation-and-the-minimal-spanning-tree-on-the-square-lattice.html</loc>
-  </url>
-  <url>
-    <loc>https://peabrane.github.io/files/potts-four-state-logarithms.html</loc>
-  </url>
-  <url>
-    <loc>https://peabrane.github.io/files/papers/six-alternating-arms-for-the-critical-three-state-random-cluster-model.html</loc>
   </url>
   <url>
     <loc>https://peabrane.github.io/files/papers/spin-correlations-and-the-magnetization-field-of-the-critical-three-state-potts-model.html</loc>
@@ -474,13 +486,7 @@
     <loc>https://peabrane.github.io/files/papers/the-compact-boson-limit-of-the-critical-six-vertex-model-on-the-torus.html</loc>
   </url>
   <url>
-    <loc>https://peabrane.github.io/files/fk-connectivity-cft.html</loc>
-  </url>
-  <url>
     <loc>https://peabrane.github.io/files/papers/the-critical-potts-and-random-cluster-models-on-the-torus-finite-size-spectrum-and-homology-of-clusters.html</loc>
-  </url>
-  <url>
-    <loc>https://peabrane.github.io/files/percolation-stress.html</loc>
   </url>
   <url>
     <loc>https://peabrane.github.io/files/papers/power-saving-for-mixed-differences-in-the-random-cluster-preprint.html</loc>
@@ -490,9 +496,6 @@
   </url>
   <url>
     <loc>https://peabrane.github.io/files/papers/the-time-constant-of-critical-first-passage-percolation-on-the-square-lattice.html</loc>
-  </url>
-  <url>
-    <loc>https://peabrane.github.io/files/fk-thermal-logarithms.html</loc>
   </url>
   <url>
     <loc>https://peabrane.github.io/files/papers/transverse-correlations-of-the-xxz-chain-and-split-edges-in-the-critical-six-vertex-model.html</loc>
