@@ -1,11 +1,11 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://peabrane.github.io/publications/</loc>
-    <lastmod>2026-12-23T00:00:00&#43;00:00</lastmod>
+    <lastmod>2026-12-24T00:00:00&#43;00:00</lastmod>
   </url>
   <url>
     <loc>https://peabrane.github.io/</loc>
-    <lastmod>2026-12-23T00:00:00&#43;00:00</lastmod>
+    <lastmod>2026-12-24T00:00:00&#43;00:00</lastmod>
   </url>
   <url>
     <loc>https://peabrane.github.io/post/rattle-ising/</loc>
@@ -382,6 +382,9 @@
   </url>
   <url>
     <loc>https://peabrane.github.io/links/</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/electric-and-magnetic-charges-together-in-the-critical-six-vertex-model.html</loc>
   </url>
   <url>
     <loc>https://peabrane.github.io/files/papers/a-criterion-for-discontinuous-transitions-in-one-dimension.html</loc>
