@@ -1,11 +1,11 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://peabrane.github.io/publications/</loc>
-    <lastmod>2026-12-24T00:00:00&#43;00:00</lastmod>
+    <lastmod>2026-12-25T00:00:00&#43;00:00</lastmod>
   </url>
   <url>
     <loc>https://peabrane.github.io/</loc>
-    <lastmod>2026-12-24T00:00:00&#43;00:00</lastmod>
+    <lastmod>2026-12-25T00:00:00&#43;00:00</lastmod>
   </url>
   <url>
     <loc>https://peabrane.github.io/post/rattle-ising/</loc>
@@ -382,6 +382,9 @@
   </url>
   <url>
     <loc>https://peabrane.github.io/links/</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/files/papers/spin-correlations-of-the-critical-xxz-chain-in-imaginary-time.html</loc>
   </url>
   <url>
     <loc>https://peabrane.github.io/files/fk-radial-spectrum.html</loc>
