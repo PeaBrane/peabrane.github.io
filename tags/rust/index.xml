@@ -11,8 +11,15 @@
     </image>
     <generator>Hugo -- 0.170.1</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://peabrane.github.io/tags/rust/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Who owns the KV cache after you press Stop?</title>
+      <link>https://peabrane.github.io/post/rattle-sgl/</link>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://peabrane.github.io/post/rattle-sgl/</guid>
+      <description>How I use Rattle and AnTT to check scheduling decisions in rattle-sgl, and why a page of keys and values sometimes travels backwards between two GPUs.</description>
+    </item>
     <item>
       <title>Every spin is right and the energy is wrong</title>
       <link>https://peabrane.github.io/post/rattle-ising/</link>
