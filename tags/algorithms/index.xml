@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Algorithms on Rudy Pei (裴彦儒)</title>
+    <link>https://peabrane.github.io/tags/algorithms/</link>
+    <description>Recent content in Algorithms on Rudy Pei (裴彦儒)</description>
+    <image>
+      <title>Rudy Pei (裴彦儒)</title>
+      <url>https://peabrane.github.io/profile_pic.jpg</url>
+      <link>https://peabrane.github.io/profile_pic.jpg</link>
+    </image>
+    <generator>Hugo -- 0.170.1</generator>
+    <language>en</language>
+    <lastBuildDate>Tue, 29 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://peabrane.github.io/tags/algorithms/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Which answer to Two Sum should the compiler reject?</title>
+      <link>https://peabrane.github.io/post/rattle-leetcode/</link>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://peabrane.github.io/post/rattle-leetcode/</guid>
+      <description>What I learned proving 86 LeetCode solutions in Rattle and AnTT. Step through Two Sum, then try the same question on an Ising spin and a KV cache.</description>
+    </item>
+  </channel>
+</rss>

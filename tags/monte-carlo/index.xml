@@ -11,8 +11,15 @@
     </image>
     <generator>Hugo -- 0.170.1</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://peabrane.github.io/tags/monte-carlo/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Which answer to Two Sum should the compiler reject?</title>
+      <link>https://peabrane.github.io/post/rattle-leetcode/</link>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://peabrane.github.io/post/rattle-leetcode/</guid>
+      <description>What I learned proving 86 LeetCode solutions in Rattle and AnTT. Step through Two Sum, then try the same question on an Ising spin and a KV cache.</description>
+    </item>
     <item>
       <title>Every spin is right and the energy is wrong</title>
       <link>https://peabrane.github.io/post/rattle-ising/</link>
