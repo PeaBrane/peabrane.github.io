@@ -387,9 +387,6 @@
     <loc>https://peabrane.github.io/archives/</loc>
   </url>
   <url>
-    <loc>https://peabrane.github.io/cv/</loc>
-  </url>
-  <url>
     <loc>https://peabrane.github.io/search/</loc>
   </url>
   <url>
@@ -1258,5 +1255,8 @@
   </url>
   <url>
     <loc>https://peabrane.github.io/publications/disorder-transfer-for-the-critical-sk-overlap-law.html</loc>
+  </url>
+  <url>
+    <loc>https://peabrane.github.io/cv/</loc>
   </url>
 </urlset>
